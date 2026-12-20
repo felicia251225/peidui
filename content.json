@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "themes": [
   {
    "id": "subway",
@@ -24387,7 +24387,7 @@
   {
    "id": "wordaround",
    "title": "万能公式",
-   "subtitle": "不会说就绕着说：22个公式，一关记一个骨架加3个例子，词不会说现编一个，老外一听就懂",
+   "subtitle": "22个万能公式：一关记一个骨架加3个例子，东西、人、地方、动作、感觉全覆盖——词到嘴边说不出来，套公式现编一个，老外一听就懂",
    "icon": "text.bubble.fill",
    "badgeTitle": "万能公式",
    "levels": [
