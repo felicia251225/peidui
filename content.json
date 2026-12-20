@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "themes": [
   {
    "id": "subway",
@@ -24387,7 +24387,7 @@
   {
    "id": "wordaround",
    "title": "不会说就绕着说",
-   "subtitle": "8个万能公式：词不会说，套公式现编一个说法，老外一听就懂",
+   "subtitle": "8个万能公式：一关记一个骨架，再看3个例子，词不会说现编一个，老外一听就懂",
    "icon": "text.bubble.fill",
    "badgeTitle": "不会说就绕着说",
    "levels": [
@@ -24395,6 +24395,11 @@
      "id": "wa-f1",
      "title": "公式1：the thing for…（干啥用的东西）",
      "words": [
+      {
+       "id": "wa-f1-0",
+       "english": "the thing for ___-ing",
+       "chinese": "公式骨架：the thing for + 做某事 = 干啥用的东西"
+      },
       {
        "id": "wa-f1-1",
        "english": "the thing for opening bottles",
@@ -24409,21 +24414,6 @@
        "id": "wa-f1-3",
        "english": "the thing for cleaning your teeth",
        "chinese": "牙刷"
-      },
-      {
-       "id": "wa-f1-4",
-       "english": "the thing for keeping money",
-       "chinese": "钱包"
-      },
-      {
-       "id": "wa-f1-5",
-       "english": "the thing for climbing up high",
-       "chinese": "梯子"
-      },
-      {
-       "id": "wa-f1-6",
-       "english": "the thing for staying dry in the rain",
-       "chinese": "雨伞"
       }
      ]
     },
@@ -24431,6 +24421,11 @@
      "id": "wa-f2",
      "title": "公式2：the thing you use to…（拿来干啥的东西）",
      "words": [
+      {
+       "id": "wa-f2-0",
+       "english": "the thing you use to ___",
+       "chinese": "公式骨架：the thing you use to + 做某事 = 拿来干啥的东西"
+      },
       {
        "id": "wa-f2-1",
        "english": "the thing you use to turn screws",
@@ -24445,21 +24440,6 @@
        "id": "wa-f2-3",
        "english": "the thing you use to eat soup",
        "chinese": "勺子"
-      },
-      {
-       "id": "wa-f2-4",
-       "english": "the thing you use to fix your hair",
-       "chinese": "梳子"
-      },
-      {
-       "id": "wa-f2-5",
-       "english": "the thing you use to clean the table",
-       "chinese": "抹布"
-      },
-      {
-       "id": "wa-f2-6",
-       "english": "the thing you use to erase mistakes",
-       "chinese": "橡皮擦"
       }
      ]
     },
@@ -24467,6 +24447,11 @@
      "id": "wa-f3",
      "title": "公式3：the place where…（干啥的地方）",
      "words": [
+      {
+       "id": "wa-f3-0",
+       "english": "the place where ___",
+       "chinese": "公式骨架：the place where + 在那儿干啥 = 那个地方"
+      },
       {
        "id": "wa-f3-1",
        "english": "the place where you try on clothes",
@@ -24481,21 +24466,6 @@
        "id": "wa-f3-3",
        "english": "the place where they check your bags",
        "chinese": "安检口"
-      },
-      {
-       "id": "wa-f3-4",
-       "english": "the place where you leave your car",
-       "chinese": "停车场"
-      },
-      {
-       "id": "wa-f3-5",
-       "english": "the place where you go for an emergency",
-       "chinese": "急诊室"
-      },
-      {
-       "id": "wa-f3-6",
-       "english": "the place where you wait for your train",
-       "chinese": "候车室"
       }
      ]
     },
@@ -24503,6 +24473,11 @@
      "id": "wa-f4",
      "title": "公式4：the person who…（干啥的人）",
      "words": [
+      {
+       "id": "wa-f4-0",
+       "english": "the person who ___",
+       "chinese": "公式骨架：the person who + 干啥 = 干那行的人"
+      },
       {
        "id": "wa-f4-1",
        "english": "the person who cuts your hair",
@@ -24517,21 +24492,6 @@
        "id": "wa-f4-3",
        "english": "the person who brings food to your house",
        "chinese": "外卖员"
-      },
-      {
-       "id": "wa-f4-4",
-       "english": "the person who takes care of the baby",
-       "chinese": "保姆"
-      },
-      {
-       "id": "wa-f4-5",
-       "english": "the person who helps you speak another language",
-       "chinese": "翻译"
-      },
-      {
-       "id": "wa-f4-6",
-       "english": "the person who watches the front door",
-       "chinese": "门卫"
       }
      ]
     },
@@ -24539,6 +24499,11 @@
      "id": "wa-f5",
      "title": "公式5：the … thing that…（先说样子再说用途）",
      "words": [
+      {
+       "id": "wa-f5-0",
+       "english": "the ___ thing that ___",
+       "chinese": "公式骨架：the + 样子 + thing that + 用途 = 先说样子再说用途"
+      },
       {
        "id": "wa-f5-1",
        "english": "the long thing that cleans the floor",
@@ -24550,24 +24515,9 @@
        "chinese": "砧板"
       },
       {
-       "id": "wa-f5-3",
-       "english": "the thin thing that holds your clothes up",
-       "chinese": "衣架"
-      },
-      {
        "id": "wa-f5-4",
        "english": "the metal thing that water comes out of",
        "chinese": "水龙头"
-      },
-      {
-       "id": "wa-f5-5",
-       "english": "the tall thing on the roof that smoke comes out of",
-       "chinese": "烟囱"
-      },
-      {
-       "id": "wa-f5-6",
-       "english": "the thing with many holes that you plug things into",
-       "chinese": "插线板"
       }
      ]
     },
@@ -24575,6 +24525,11 @@
      "id": "wa-f6",
      "title": "公式6：my … feels…（身体哪儿不对劲）",
      "words": [
+      {
+       "id": "wa-f6-0",
+       "english": "my ___ feels ___",
+       "chinese": "公式骨架：my + 身体部位 + feels + 感觉 = 哪儿不对劲"
+      },
       {
        "id": "wa-f6-1",
        "english": "my leg feels numb and tingly",
@@ -24586,24 +24541,9 @@
        "chinese": "头晕"
       },
       {
-       "id": "wa-f6-3",
-       "english": "my voice sounds rough",
-       "chinese": "嗓子哑了"
-      },
-      {
-       "id": "wa-f6-4",
-       "english": "my eyes feel dry and tired",
-       "chinese": "眼睛干"
-      },
-      {
        "id": "wa-f6-5",
        "english": "my stomach feels bad after eating",
        "chinese": "胃不舒服"
-      },
-      {
-       "id": "wa-f6-6",
-       "english": "my hands are so cold I can't feel them",
-       "chinese": "手冻僵了"
       }
      ]
     },
@@ -24611,6 +24551,11 @@
      "id": "wa-f7",
      "title": "公式7：不说词，说发生了什么",
      "words": [
+      {
+       "id": "wa-f7-0",
+       "english": "Say what happened, not the word",
+       "chinese": "公式骨架：不说那个词，把发生的事说出来"
+      },
       {
        "id": "wa-f7-1",
        "english": "I hurt my ankle when I was walking",
@@ -24622,24 +24567,9 @@
        "chinese": "落枕了"
       },
       {
-       "id": "wa-f7-3",
-       "english": "water went down the wrong way when I was drinking",
-       "chinese": "呛到了"
-      },
-      {
        "id": "wa-f7-4",
        "english": "I ate something bad and keep running to the bathroom",
        "chinese": "拉肚子了"
-      },
-      {
-       "id": "wa-f7-5",
-       "english": "my skin got burned from the sun",
-       "chinese": "晒伤了"
-      },
-      {
-       "id": "wa-f7-6",
-       "english": "I was in the sun too long and I feel sick",
-       "chinese": "中暑了"
       }
      ]
     },
@@ -24647,6 +24577,11 @@
      "id": "wa-f8",
      "title": "公式8：I feel…（说感觉和状态）",
      "words": [
+      {
+       "id": "wa-f8-0",
+       "english": "I feel ___",
+       "chinese": "公式骨架：I feel + 状态 = 说感觉和状态"
+      },
       {
        "id": "wa-f8-1",
        "english": "I feel sick when I ride in a car",
@@ -24658,24 +24593,9 @@
        "chinese": "时差没倒过来"
       },
       {
-       "id": "wa-f8-3",
-       "english": "I don't feel like eating anything",
-       "chinese": "没胃口"
-      },
-      {
        "id": "wa-f8-4",
        "english": "I feel itchy after I eat this",
        "chinese": "过敏了"
-      },
-      {
-       "id": "wa-f8-5",
-       "english": "I feel nervous and my heart is beating fast",
-       "chinese": "紧张"
-      },
-      {
-       "id": "wa-f8-6",
-       "english": "I feel sad because I miss my family",
-       "chinese": "想家了"
       }
      ]
     }
