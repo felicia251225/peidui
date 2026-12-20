@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "themes": [
   {
    "id": "subway",
@@ -24387,7 +24387,7 @@
   {
    "id": "wordaround",
    "title": "不会说就绕着说",
-   "subtitle": "8个万能公式：一关记一个骨架，再看3个例子，词不会说现编一个，老外一听就懂",
+   "subtitle": "22个万能公式：一关记一个骨架，再看3个例子，东西、人、地方、动作、感觉全覆盖，词不会说现编一个",
    "icon": "text.bubble.fill",
    "badgeTitle": "不会说就绕着说",
    "levels": [
@@ -24596,6 +24596,370 @@
        "id": "wa-f8-4",
        "english": "I feel itchy after I eat this",
        "chinese": "过敏了"
+      }
+     ]
+    },
+    {
+     "id": "wa-f9",
+     "title": "公式9：It's a kind of…（说它是哪一类）",
+     "words": [
+      {
+       "id": "wa-f9-0",
+       "english": "It's a kind of ___",
+       "chinese": "公式骨架：It's a kind of + 类别 = 它是哪一类的"
+      },
+      {
+       "id": "wa-f9-1",
+       "english": "It's a kind of fruit that is yellow and sour",
+       "chinese": "柠檬"
+      },
+      {
+       "id": "wa-f9-2",
+       "english": "It's a kind of meat from a pig",
+       "chinese": "猪肉"
+      },
+      {
+       "id": "wa-f9-3",
+       "english": "It's a kind of vegetable that makes you cry when you cut it",
+       "chinese": "洋葱"
+      }
+     ]
+    },
+    {
+     "id": "wa-f10",
+     "title": "公式10：It looks like…（说它像什么）",
+     "words": [
+      {
+       "id": "wa-f10-0",
+       "english": "It looks / smells / tastes like ___",
+       "chinese": "公式骨架：It looks/smells/tastes like + 熟悉的东西 = 它像什么"
+      },
+      {
+       "id": "wa-f10-1",
+       "english": "It looks like a small horse",
+       "chinese": "驴"
+      },
+      {
+       "id": "wa-f10-2",
+       "english": "It smells like flowers and you put it on your skin",
+       "chinese": "香水"
+      },
+      {
+       "id": "wa-f10-3",
+       "english": "It tastes sweet like sugar but it comes from bees",
+       "chinese": "蜂蜜"
+      }
+     ]
+    },
+    {
+     "id": "wa-f11",
+     "title": "公式11：动作不会说（说动作的样子）",
+     "words": [
+      {
+       "id": "wa-f11-0",
+       "english": "You ___ when you ___",
+       "chinese": "公式骨架：You + 动作的样子 + when… = 不说动作词，把动作说出来"
+      },
+      {
+       "id": "wa-f11-1",
+       "english": "You open your mouth wide when you're tired",
+       "chinese": "打哈欠"
+      },
+      {
+       "id": "wa-f11-2",
+       "english": "You lift your shoulders up when you don't know",
+       "chinese": "耸肩"
+      },
+      {
+       "id": "wa-f11-3",
+       "english": "You keep making a sound you can't stop after eating too fast",
+       "chinese": "打嗝"
+      }
+     ]
+    },
+    {
+     "id": "wa-f12",
+     "title": "公式12：直接问（How do you say…?）",
+     "words": [
+      {
+       "id": "wa-f12-0",
+       "english": "How do you say ___ in English?",
+       "chinese": "公式骨架：实在编不出来，就指着东西直接问"
+      },
+      {
+       "id": "wa-f12-1",
+       "english": "How do you say this in English?",
+       "chinese": "这个用英语怎么说？"
+      },
+      {
+       "id": "wa-f12-2",
+       "english": "What do you call this in English?",
+       "chinese": "这个东西英语叫什么？"
+      },
+      {
+       "id": "wa-f12-3",
+       "english": "What's the word for this in English?",
+       "chinese": "这个的英语单词是什么？"
+      }
+     ]
+    },
+    {
+     "id": "wa-f13",
+     "title": "公式13：It's made of…（说材质）",
+     "words": [
+      {
+       "id": "wa-f13-0",
+       "english": "It's made of ___",
+       "chinese": "公式骨架：It's made of + 材料 = 它是什么做的"
+      },
+      {
+       "id": "wa-f13-1",
+       "english": "It's made of paper and you drink from it",
+       "chinese": "纸杯"
+      },
+      {
+       "id": "wa-f13-2",
+       "english": "It's made of glass and you see yourself in it",
+       "chinese": "镜子"
+      },
+      {
+       "id": "wa-f13-3",
+       "english": "It's made of wood and you write with it",
+       "chinese": "铅笔"
+      }
+     ]
+    },
+    {
+     "id": "wa-f14",
+     "title": "公式14：说形状大小（as big as…）",
+     "words": [
+      {
+       "id": "wa-f14-0",
+       "english": "It's ___ and as big as ___",
+       "chinese": "公式骨架：形状 + as big as + 熟悉的东西 = 说形状和大小"
+      },
+      {
+       "id": "wa-f14-1",
+       "english": "It's round, flat, and about as big as a plate",
+       "chinese": "披萨"
+      },
+      {
+       "id": "wa-f14-2",
+       "english": "It's long and green and you eat it in a salad",
+       "chinese": "黄瓜"
+      },
+      {
+       "id": "wa-f14-3",
+       "english": "It's tiny and round, and many grow together on one stem",
+       "chinese": "葡萄"
+      }
+     ]
+    },
+    {
+     "id": "wa-f15",
+     "title": "公式15：否定排除（Not this one…）",
+     "words": [
+      {
+       "id": "wa-f15-0",
+       "english": "Not the ___ one, the ___ one",
+       "chinese": "公式骨架：Not the…one, the…one = 不是这个，是那个"
+      },
+      {
+       "id": "wa-f15-1",
+       "english": "Not the big one, the small one",
+       "chinese": "小的那个"
+      },
+      {
+       "id": "wa-f15-2",
+       "english": "Not the hot one, the cold one",
+       "chinese": "凉的那个"
+      },
+      {
+       "id": "wa-f15-3",
+       "english": "Not this one, the one on the left",
+       "chinese": "左边那个"
+      }
+     ]
+    },
+    {
+     "id": "wa-f16",
+     "title": "公式16：说方位（next to / across from）",
+     "words": [
+      {
+       "id": "wa-f16-0",
+       "english": "___ next to / across from / between ___",
+       "chinese": "公式骨架：next to / across from / between = 说它在什么旁边"
+      },
+      {
+       "id": "wa-f16-1",
+       "english": "the small shop next to the bank",
+       "chinese": "银行旁边的小店"
+      },
+      {
+       "id": "wa-f16-2",
+       "english": "the restaurant across from the school",
+       "chinese": "学校对面的餐厅"
+      },
+      {
+       "id": "wa-f16-3",
+       "english": "the house between the park and the store",
+       "chinese": "公园和商店中间的房子"
+      }
+     ]
+    },
+    {
+     "id": "wa-f17",
+     "title": "公式17：说部件（the part of…）",
+     "words": [
+      {
+       "id": "wa-f17-0",
+       "english": "the part of ___ that ___",
+       "chinese": "公式骨架：the part of + 整体 + that… = 某个东西的一部分"
+      },
+      {
+       "id": "wa-f17-1",
+       "english": "the part of the car that you hold to drive",
+       "chinese": "方向盘"
+      },
+      {
+       "id": "wa-f17-2",
+       "english": "the small part on top of the bottle that you take off to drink",
+       "chinese": "瓶盖"
+      },
+      {
+       "id": "wa-f17-3",
+       "english": "the part of the door you hold and turn to open it",
+       "chinese": "门把手"
+      }
+     ]
+    },
+    {
+     "id": "wa-f18",
+     "title": "公式18：说反义（the opposite of…）",
+     "words": [
+      {
+       "id": "wa-f18-0",
+       "english": "It's the opposite of ___",
+       "chinese": "公式骨架：It's the opposite of + 你会说的那个词 = 说它的反面"
+      },
+      {
+       "id": "wa-f18-1",
+       "english": "It's the opposite of hot",
+       "chinese": "冷"
+      },
+      {
+       "id": "wa-f18-2",
+       "english": "It's the opposite of expensive",
+       "chinese": "便宜"
+      },
+      {
+       "id": "wa-f18-3",
+       "english": "It's the opposite of fast",
+       "chinese": "慢"
+      }
+     ]
+    },
+    {
+     "id": "wa-f19",
+     "title": "公式19：认人（the person with…）",
+     "words": [
+      {
+       "id": "wa-f19-0",
+       "english": "the person with / in ___",
+       "chinese": "公式骨架：the person with/in + 穿戴长相 = 靠特征认人"
+      },
+      {
+       "id": "wa-f19-1",
+       "english": "the woman with long black hair",
+       "chinese": "长黑发的女人"
+      },
+      {
+       "id": "wa-f19-2",
+       "english": "the man in the blue shirt",
+       "chinese": "穿蓝衬衫的男人"
+      },
+      {
+       "id": "wa-f19-3",
+       "english": "the old man with glasses",
+       "chinese": "戴眼镜的老爷爷"
+      }
+     ]
+    },
+    {
+     "id": "wa-f20",
+     "title": "公式20：例举法（things like…）",
+     "words": [
+      {
+       "id": "wa-f20-0",
+       "english": "things like ___ and ___",
+       "chinese": "公式骨架：things like A and B = 说不出类别，就列两个同类"
+      },
+      {
+       "id": "wa-f20-1",
+       "english": "sweet things like cake and cookies",
+       "chinese": "甜点"
+      },
+      {
+       "id": "wa-f20-2",
+       "english": "things like bread and rice that fill you up",
+       "chinese": "主食"
+      },
+      {
+       "id": "wa-f20-3",
+       "english": "animals like dogs and cats that live with people",
+       "chinese": "宠物"
+      }
+     ]
+    },
+    {
+     "id": "wa-f21",
+     "title": "公式21：求助三件套（show me / write it / slowly）",
+     "words": [
+      {
+       "id": "wa-f21-0",
+       "english": "Can you show me / write it down / say it slowly?",
+       "chinese": "公式骨架：听不懂、记不住，就请对方示范、写下来、说慢点"
+      },
+      {
+       "id": "wa-f21-1",
+       "english": "Can you show me how to do it?",
+       "chinese": "你能示范给我看吗？"
+      },
+      {
+       "id": "wa-f21-2",
+       "english": "Can you write it down for me?",
+       "chinese": "你能帮我写下来吗？"
+      },
+      {
+       "id": "wa-f21-3",
+       "english": "Can you say that again, slowly?",
+       "chinese": "你能慢一点再说一遍吗？"
+      }
+     ]
+    },
+    {
+     "id": "wa-f22",
+     "title": "公式22：中国特有物（In Chinese it's called…）",
+     "words": [
+      {
+       "id": "wa-f22-0",
+       "english": "In Chinese it's called ___. It's a kind of ___",
+       "chinese": "公式骨架：先报中文名，再说它是哪一类、是什么做的"
+      },
+      {
+       "id": "wa-f22-1",
+       "english": "In Chinese it's called zongzi. It's a kind of food made of rice, wrapped in leaves",
+       "chinese": "粽子"
+      },
+      {
+       "id": "wa-f22-2",
+       "english": "In Chinese it's called mahjong. It's a game four people play with small tiles",
+       "chinese": "麻将"
+      },
+      {
+       "id": "wa-f22-3",
+       "english": "In Chinese it's called jiaozi. It's a kind of food with meat inside, like a small pocket",
+       "chinese": "饺子"
       }
      ]
     }
