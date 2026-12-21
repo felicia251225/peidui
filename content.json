@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "themes": [
   {
    "id": "subway",
@@ -3803,6 +3803,870 @@
        "id": "sentences-l84-6",
        "english": "Hope to see you soon.",
        "chinese": "希望很快再见。"
+      }
+     ]
+    },
+    {
+     "id": "l85",
+     "title": "在超市结账",
+     "words": [
+      {
+       "id": "sentences-l85-1",
+       "english": "Can I use my own bag?",
+       "chinese": "我可以用自己的袋子吗？"
+      },
+      {
+       "id": "sentences-l85-2",
+       "english": "I don't need a bag, thanks.",
+       "chinese": "谢谢，我不用袋子。"
+      },
+      {
+       "id": "sentences-l85-3",
+       "english": "Can you put the cold items together?",
+       "chinese": "冷藏的东西可以放一起吗？"
+      },
+      {
+       "id": "sentences-l85-4",
+       "english": "I think this price is wrong.",
+       "chinese": "我觉得这个价格不对。"
+      },
+      {
+       "id": "sentences-l85-5",
+       "english": "Can I split the payment?",
+       "chinese": "可以分开付款吗？"
+      },
+      {
+       "id": "sentences-l85-6",
+       "english": "Please put the receipt in the bag.",
+       "chinese": "请把小票放进袋子里。"
+      }
+     ]
+    },
+    {
+     "id": "l86",
+     "title": "买菜挑水果",
+     "words": [
+      {
+       "id": "sentences-l86-1",
+       "english": "Is this ripe?",
+       "chinese": "这个熟了吗？"
+      },
+      {
+       "id": "sentences-l86-2",
+       "english": "How do I know if it's sweet?",
+       "chinese": "怎么看它甜不甜？"
+      },
+      {
+       "id": "sentences-l86-3",
+       "english": "Can I taste a sample?",
+       "chinese": "可以尝一下吗？"
+      },
+      {
+       "id": "sentences-l86-4",
+       "english": "These are on sale, right?",
+       "chinese": "这些在打折，对吗？"
+      },
+      {
+       "id": "sentences-l86-5",
+       "english": "I need two pounds of apples.",
+       "chinese": "我要两磅苹果。"
+      },
+      {
+       "id": "sentences-l86-6",
+       "english": "Please weigh this for me.",
+       "chinese": "请帮我称一下这个。"
+      }
+     ]
+    },
+    {
+     "id": "l87",
+     "title": "咖啡店进阶",
+     "words": [
+      {
+       "id": "sentences-l87-1",
+       "english": "Can I get it half sweet?",
+       "chinese": "可以半糖吗？"
+      },
+      {
+       "id": "sentences-l87-2",
+       "english": "Make it hot, please.",
+       "chinese": "请做热的。"
+      },
+      {
+       "id": "sentences-l87-3",
+       "english": "Can I add an extra shot?",
+       "chinese": "可以多加一份浓缩吗？"
+      },
+      {
+       "id": "sentences-l87-4",
+       "english": "No whipped cream, please.",
+       "chinese": "不要打发奶油，谢谢。"
+      },
+      {
+       "id": "sentences-l87-5",
+       "english": "Can I get a lid and a straw?",
+       "chinese": "可以给我杯盖和吸管吗？"
+      },
+      {
+       "id": "sentences-l87-6",
+       "english": "I'll wait by the counter.",
+       "chinese": "我在柜台旁边等。"
+      }
+     ]
+    },
+    {
+     "id": "l88",
+     "title": "餐厅点菜进阶",
+     "words": [
+      {
+       "id": "sentences-l88-1",
+       "english": "What do you recommend?",
+       "chinese": "你推荐什么？"
+      },
+      {
+       "id": "sentences-l88-2",
+       "english": "Can we share this dish?",
+       "chinese": "这道菜可以分着吃吗？"
+      },
+      {
+       "id": "sentences-l88-3",
+       "english": "Medium rare, please.",
+       "chinese": "请做三分熟。"
+      },
+      {
+       "id": "sentences-l88-4",
+       "english": "Can I get the sauce on the side?",
+       "chinese": "酱汁可以单独放吗？"
+      },
+      {
+       "id": "sentences-l88-5",
+       "english": "We need a few more minutes to decide.",
+       "chinese": "我们还需要几分钟决定。"
+      },
+      {
+       "id": "sentences-l88-6",
+       "english": "Can we get separate checks?",
+       "chinese": "可以分开结账吗？"
+      }
+     ]
+    },
+    {
+     "id": "l89",
+     "title": "酒店入住",
+     "words": [
+      {
+       "id": "sentences-l89-1",
+       "english": "I have a reservation under Fang.",
+       "chinese": "我用 Fang 这个名字订了房。"
+      },
+      {
+       "id": "sentences-l89-2",
+       "english": "Can I check in early?",
+       "chinese": "可以提前入住吗？"
+      },
+      {
+       "id": "sentences-l89-3",
+       "english": "Is parking included?",
+       "chinese": "包含停车吗？"
+      },
+      {
+       "id": "sentences-l89-4",
+       "english": "What floor is my room on?",
+       "chinese": "我的房间在几楼？"
+      },
+      {
+       "id": "sentences-l89-5",
+       "english": "Can I get an extra key card?",
+       "chinese": "可以多给我一张房卡吗？"
+      },
+      {
+       "id": "sentences-l89-6",
+       "english": "What time is checkout?",
+       "chinese": "退房时间是几点？"
+      }
+     ]
+    },
+    {
+     "id": "l90",
+     "title": "坐公交",
+     "words": [
+      {
+       "id": "sentences-l90-1",
+       "english": "Does this bus go downtown?",
+       "chinese": "这辆公交去市中心吗？"
+      },
+      {
+       "id": "sentences-l90-2",
+       "english": "How much is the fare?",
+       "chinese": "车费多少钱？"
+      },
+      {
+       "id": "sentences-l90-3",
+       "english": "Can I tap my card to pay?",
+       "chinese": "可以刷卡付款吗？"
+      },
+      {
+       "id": "sentences-l90-4",
+       "english": "Please let me off at the next stop.",
+       "chinese": "请在下一站让我下车。"
+      },
+      {
+       "id": "sentences-l90-5",
+       "english": "I missed my stop.",
+       "chinese": "我坐过站了。"
+      },
+      {
+       "id": "sentences-l90-6",
+       "english": "How often does this bus come?",
+       "chinese": "这辆公交多久一班？"
+      }
+     ]
+    },
+    {
+     "id": "l91",
+     "title": "打车进阶",
+     "words": [
+      {
+       "id": "sentences-l91-1",
+       "english": "I'm waiting outside the main entrance.",
+       "chinese": "我在正门外等。"
+      },
+      {
+       "id": "sentences-l91-2",
+       "english": "Please put my bag in the trunk.",
+       "chinese": "请把我的包放进后备箱。"
+      },
+      {
+       "id": "sentences-l91-3",
+       "english": "Please turn up the heat.",
+       "chinese": "请把暖气开大一点。"
+      },
+      {
+       "id": "sentences-l91-4",
+       "english": "Is this the fastest way?",
+       "chinese": "这是最快的路线吗？"
+      },
+      {
+       "id": "sentences-l91-5",
+       "english": "You can drop me off here.",
+       "chinese": "你在这里让我下车就行。"
+      },
+      {
+       "id": "sentences-l91-6",
+       "english": "Thanks, have a good night.",
+       "chinese": "谢谢，祝你今晚愉快。"
+      }
+     ]
+    },
+    {
+     "id": "l92",
+     "title": "机场安检登机",
+     "words": [
+      {
+       "id": "sentences-l92-1",
+       "english": "Do I need to take off my shoes?",
+       "chinese": "我需要脱鞋吗？"
+      },
+      {
+       "id": "sentences-l92-2",
+       "english": "My laptop is in this bag.",
+       "chinese": "我的笔记本电脑在这个包里。"
+      },
+      {
+       "id": "sentences-l92-3",
+       "english": "Can I keep my jacket on?",
+       "chinese": "我可以不脱外套吗？"
+      },
+      {
+       "id": "sentences-l92-4",
+       "english": "Which gate is my flight?",
+       "chinese": "我的航班在哪个登机口？"
+      },
+      {
+       "id": "sentences-l92-5",
+       "english": "Has boarding started?",
+       "chinese": "开始登机了吗？"
+      },
+      {
+       "id": "sentences-l92-6",
+       "english": "Can someone help me with my bag?",
+       "chinese": "有人能帮我拿包吗？"
+      }
+     ]
+    },
+    {
+     "id": "l93",
+     "title": "银行进阶",
+     "words": [
+      {
+       "id": "sentences-l93-1",
+       "english": "I lost my debit card.",
+       "chinese": "我的借记卡丢了。"
+      },
+      {
+       "id": "sentences-l93-2",
+       "english": "Can I freeze my card?",
+       "chinese": "可以冻结我的卡吗？"
+      },
+      {
+       "id": "sentences-l93-3",
+       "english": "I see a charge I don't recognize.",
+       "chinese": "我看到一笔不认识的扣款。"
+      },
+      {
+       "id": "sentences-l93-4",
+       "english": "How do I set up direct deposit?",
+       "chinese": "怎么设置工资自动存入？"
+      },
+      {
+       "id": "sentences-l93-5",
+       "english": "Can I get a cashier's check?",
+       "chinese": "可以开一张银行本票吗？"
+      },
+      {
+       "id": "sentences-l93-6",
+       "english": "What are the fees for this account?",
+       "chinese": "这个账户有哪些费用？"
+      }
+     ]
+    },
+    {
+     "id": "l94",
+     "title": "办手机卡",
+     "words": [
+      {
+       "id": "sentences-l94-1",
+       "english": "I need a new SIM card.",
+       "chinese": "我需要一张新 SIM 卡。"
+      },
+      {
+       "id": "sentences-l94-2",
+       "english": "Can I keep my old number?",
+       "chinese": "可以保留我的旧号码吗？"
+      },
+      {
+       "id": "sentences-l94-3",
+       "english": "How much data do I get?",
+       "chinese": "有多少流量？"
+      },
+      {
+       "id": "sentences-l94-4",
+       "english": "Is there a contract?",
+       "chinese": "需要签合约吗？"
+      },
+      {
+       "id": "sentences-l94-5",
+       "english": "My phone has no signal.",
+       "chinese": "我的手机没信号。"
+      },
+      {
+       "id": "sentences-l94-6",
+       "english": "Can you help me set it up?",
+       "chinese": "你能帮我设置好吗？"
+      }
+     ]
+    },
+    {
+     "id": "l95",
+     "title": "看医生进阶",
+     "words": [
+      {
+       "id": "sentences-l95-1",
+       "english": "It started two days ago.",
+       "chinese": "两天前开始的。"
+      },
+      {
+       "id": "sentences-l95-2",
+       "english": "It hurts when I breathe.",
+       "chinese": "我呼吸时疼。"
+      },
+      {
+       "id": "sentences-l95-3",
+       "english": "I take this medicine every day.",
+       "chinese": "我每天吃这个药。"
+      },
+      {
+       "id": "sentences-l95-4",
+       "english": "Do I need a blood test?",
+       "chinese": "我需要验血吗？"
+      },
+      {
+       "id": "sentences-l95-5",
+       "english": "When will I get the results?",
+       "chinese": "什么时候出结果？"
+      },
+      {
+       "id": "sentences-l95-6",
+       "english": "Should I come back next week?",
+       "chinese": "我下周需要再来吗？"
+      }
+     ]
+    },
+    {
+     "id": "l96",
+     "title": "孩子学校进阶",
+     "words": [
+      {
+       "id": "sentences-l96-1",
+       "english": "My child left her backpack at school.",
+       "chinese": "我孩子把书包落在学校了。"
+      },
+      {
+       "id": "sentences-l96-2",
+       "english": "Can she stay after school today?",
+       "chinese": "她今天放学后可以留在学校吗？"
+      },
+      {
+       "id": "sentences-l96-3",
+       "english": "Who do I call if she's absent?",
+       "chinese": "她请假要打给谁？"
+      },
+      {
+       "id": "sentences-l96-4",
+       "english": "She is allergic to milk.",
+       "chinese": "她对牛奶过敏。"
+      },
+      {
+       "id": "sentences-l96-5",
+       "english": "Can I pick her up early?",
+       "chinese": "我可以提前接她吗？"
+      },
+      {
+       "id": "sentences-l96-6",
+       "english": "Please call me if anything happens.",
+       "chinese": "有事请给我打电话。"
+      }
+     ]
+    },
+    {
+     "id": "l97",
+     "title": "租房维修",
+     "words": [
+      {
+       "id": "sentences-l97-1",
+       "english": "The heater stopped working.",
+       "chinese": "暖气坏了。"
+      },
+      {
+       "id": "sentences-l97-2",
+       "english": "There is water under the sink.",
+       "chinese": "水槽下面有水。"
+      },
+      {
+       "id": "sentences-l97-3",
+       "english": "Can someone come this afternoon?",
+       "chinese": "今天下午有人能来吗？"
+      },
+      {
+       "id": "sentences-l97-4",
+       "english": "I will be home after five.",
+       "chinese": "我五点后在家。"
+      },
+      {
+       "id": "sentences-l97-5",
+       "english": "Please text me before you arrive.",
+       "chinese": "到之前请发短信给我。"
+      },
+      {
+       "id": "sentences-l97-6",
+       "english": "The problem is fixed now.",
+       "chinese": "问题现在修好了。"
+      }
+     ]
+    },
+    {
+     "id": "l98",
+     "title": "修车",
+     "words": [
+      {
+       "id": "sentences-l98-1",
+       "english": "The check engine light is on.",
+       "chinese": "发动机故障灯亮了。"
+      },
+      {
+       "id": "sentences-l98-2",
+       "english": "Can you check the brakes?",
+       "chinese": "可以检查一下刹车吗？"
+      },
+      {
+       "id": "sentences-l98-3",
+       "english": "How long will the repair take?",
+       "chinese": "修理需要多久？"
+      },
+      {
+       "id": "sentences-l98-4",
+       "english": "Can I wait here?",
+       "chinese": "我可以在这里等吗？"
+      },
+      {
+       "id": "sentences-l98-5",
+       "english": "Please call me before you fix it.",
+       "chinese": "修之前请先打电话给我。"
+      },
+      {
+       "id": "sentences-l98-6",
+       "english": "Is it safe to drive?",
+       "chinese": "还能安全开吗？"
+      }
+     ]
+    },
+    {
+     "id": "l99",
+     "title": "邮局快递进阶",
+     "words": [
+      {
+       "id": "sentences-l99-1",
+       "english": "I need a box for this.",
+       "chinese": "我需要一个箱子装这个。"
+      },
+      {
+       "id": "sentences-l99-2",
+       "english": "Can I buy stamps here?",
+       "chinese": "这里可以买邮票吗？"
+      },
+      {
+       "id": "sentences-l99-3",
+       "english": "How long will it take to arrive?",
+       "chinese": "多久能到？"
+      },
+      {
+       "id": "sentences-l99-4",
+       "english": "I need it there by Monday.",
+       "chinese": "我需要它周一前到。"
+      },
+      {
+       "id": "sentences-l99-5",
+       "english": "Can I track this package?",
+       "chinese": "这个包裹可以查物流吗？"
+      },
+      {
+       "id": "sentences-l99-6",
+       "english": "Please write the address clearly.",
+       "chinese": "请把地址写清楚。"
+      }
+     ]
+    },
+    {
+     "id": "l100",
+     "title": "工作沟通",
+     "words": [
+      {
+       "id": "sentences-l100-1",
+       "english": "I need to leave early today.",
+       "chinese": "我今天需要早点走。"
+      },
+      {
+       "id": "sentences-l100-2",
+       "english": "Can I switch shifts with you?",
+       "chinese": "我可以和你换班吗？"
+      },
+      {
+       "id": "sentences-l100-3",
+       "english": "I finished the report.",
+       "chinese": "我把报告做完了。"
+      },
+      {
+       "id": "sentences-l100-4",
+       "english": "Can you check this for me?",
+       "chinese": "你能帮我检查一下吗？"
+      },
+      {
+       "id": "sentences-l100-5",
+       "english": "Let's talk after the meeting.",
+       "chinese": "会后我们再谈。"
+      },
+      {
+       "id": "sentences-l100-6",
+       "english": "I will send it tonight.",
+       "chinese": "我今晚发给你。"
+      }
+     ]
+    },
+    {
+     "id": "l101",
+     "title": "找工作面试",
+     "words": [
+      {
+       "id": "sentences-l101-1",
+       "english": "I am looking for a part-time job.",
+       "chinese": "我在找兼职工作。"
+      },
+      {
+       "id": "sentences-l101-2",
+       "english": "What are the working hours?",
+       "chinese": "工作时间是怎样的？"
+      },
+      {
+       "id": "sentences-l101-3",
+       "english": "I can start next week.",
+       "chinese": "我下周可以开始。"
+      },
+      {
+       "id": "sentences-l101-4",
+       "english": "I have two years of experience.",
+       "chinese": "我有两年经验。"
+      },
+      {
+       "id": "sentences-l101-5",
+       "english": "What is the next step?",
+       "chinese": "下一步是什么？"
+      },
+      {
+       "id": "sentences-l101-6",
+       "english": "Thank you for your time.",
+       "chinese": "谢谢你抽时间见我。"
+      }
+     ]
+    },
+    {
+     "id": "l102",
+     "title": "请邻居帮忙",
+     "words": [
+      {
+       "id": "sentences-l102-1",
+       "english": "Could you water my plants?",
+       "chinese": "你能帮我浇花吗？"
+      },
+      {
+       "id": "sentences-l102-2",
+       "english": "I will be away for a week.",
+       "chinese": "我要离开一周。"
+      },
+      {
+       "id": "sentences-l102-3",
+       "english": "Please bring in my mail.",
+       "chinese": "请帮我把邮件拿进来。"
+      },
+      {
+       "id": "sentences-l102-4",
+       "english": "Sorry about the noise last night.",
+       "chinese": "抱歉昨晚太吵了。"
+      },
+      {
+       "id": "sentences-l102-5",
+       "english": "Let me know if you need anything.",
+       "chinese": "需要什么就告诉我。"
+      },
+      {
+       "id": "sentences-l102-6",
+       "english": "I really appreciate your help.",
+       "chinese": "真的很感谢你的帮忙。"
+      }
+     ]
+    },
+    {
+     "id": "l103",
+     "title": "天气出行",
+     "words": [
+      {
+       "id": "sentences-l103-1",
+       "english": "The roads are slippery today.",
+       "chinese": "今天路面很滑。"
+      },
+      {
+       "id": "sentences-l103-2",
+       "english": "Drive carefully in the snow.",
+       "chinese": "下雪天开车小心。"
+      },
+      {
+       "id": "sentences-l103-3",
+       "english": "It is getting colder tonight.",
+       "chinese": "今晚会更冷。"
+      },
+      {
+       "id": "sentences-l103-4",
+       "english": "Bring a jacket just in case.",
+       "chinese": "带件外套，以防万一。"
+      },
+      {
+       "id": "sentences-l103-5",
+       "english": "The sun is coming out.",
+       "chinese": "太阳出来了。"
+      },
+      {
+       "id": "sentences-l103-6",
+       "english": "We should leave early tomorrow.",
+       "chinese": "我们明天应该早点出发。"
+      }
+     ]
+    },
+    {
+     "id": "l104",
+     "title": "购物退换进阶",
+     "words": [
+      {
+       "id": "sentences-l104-1",
+       "english": "I bought this last week.",
+       "chinese": "我上周买的这个。"
+      },
+      {
+       "id": "sentences-l104-2",
+       "english": "It stopped working after two days.",
+       "chinese": "用了两天就坏了。"
+      },
+      {
+       "id": "sentences-l104-3",
+       "english": "Can I get a replacement?",
+       "chinese": "可以换一个吗？"
+      },
+      {
+       "id": "sentences-l104-4",
+       "english": "Do you have it in a different color?",
+       "chinese": "有其他颜色吗？"
+      },
+      {
+       "id": "sentences-l104-5",
+       "english": "I would like store credit.",
+       "chinese": "我想要商店抵用金。"
+      },
+      {
+       "id": "sentences-l104-6",
+       "english": "Can you check in the back?",
+       "chinese": "你能去后面仓库看看吗？"
+      }
+     ]
+    },
+    {
+     "id": "l105",
+     "title": "美发进阶",
+     "words": [
+      {
+       "id": "sentences-l105-1",
+       "english": "I want it a little shorter in the back.",
+       "chinese": "后面我想再短一点。"
+      },
+      {
+       "id": "sentences-l105-2",
+       "english": "Please don't cut too much.",
+       "chinese": "请不要剪太多。"
+      },
+      {
+       "id": "sentences-l105-3",
+       "english": "Can you wash my hair first?",
+       "chinese": "可以先洗头吗？"
+      },
+      {
+       "id": "sentences-l105-4",
+       "english": "I like this color.",
+       "chinese": "我喜欢这个颜色。"
+      },
+      {
+       "id": "sentences-l105-5",
+       "english": "How much should I tip?",
+       "chinese": "我应该给多少小费？"
+      },
+      {
+       "id": "sentences-l105-6",
+       "english": "Can I pay at the front?",
+       "chinese": "我可以在前台付款吗？"
+      }
+     ]
+    },
+    {
+     "id": "l106",
+     "title": "宠物日常",
+     "words": [
+      {
+       "id": "sentences-l106-1",
+       "english": "She needs a walk.",
+       "chinese": "她需要出去遛一遛。"
+      },
+      {
+       "id": "sentences-l106-2",
+       "english": "He is scared of loud noises.",
+       "chinese": "他害怕大声音。"
+      },
+      {
+       "id": "sentences-l106-3",
+       "english": "Can I bring my cat inside?",
+       "chinese": "我可以带猫进去吗？"
+      },
+      {
+       "id": "sentences-l106-4",
+       "english": "She eats twice a day.",
+       "chinese": "她一天吃两顿。"
+      },
+      {
+       "id": "sentences-l106-5",
+       "english": "He needs fresh water.",
+       "chinese": "他需要新鲜的水。"
+      },
+      {
+       "id": "sentences-l106-6",
+       "english": "Please be gentle with her.",
+       "chinese": "请对她温柔一点。"
+      }
+     ]
+    },
+    {
+     "id": "l107",
+     "title": "朋友邀约进阶",
+     "words": [
+      {
+       "id": "sentences-l107-1",
+       "english": "Would you like to join us?",
+       "chinese": "你想和我们一起吗？"
+      },
+      {
+       "id": "sentences-l107-2",
+       "english": "We are meeting at my place.",
+       "chinese": "我们在我家集合。"
+      },
+      {
+       "id": "sentences-l107-3",
+       "english": "Bring whatever you like.",
+       "chinese": "你想带什么都行。"
+      },
+      {
+       "id": "sentences-l107-4",
+       "english": "No need to bring anything.",
+       "chinese": "不用带任何东西。"
+      },
+      {
+       "id": "sentences-l107-5",
+       "english": "Let me know if you can make it.",
+       "chinese": "你能来就告诉我。"
+      },
+      {
+       "id": "sentences-l107-6",
+       "english": "It would be great to see you.",
+       "chinese": "能见到你就太好了。"
+      }
+     ]
+    },
+    {
+     "id": "l108",
+     "title": "祝福进阶",
+     "words": [
+      {
+       "id": "sentences-l108-1",
+       "english": "Happy Thanksgiving!",
+       "chinese": "感恩节快乐！"
+      },
+      {
+       "id": "sentences-l108-2",
+       "english": "Enjoy your holiday!",
+       "chinese": "祝你假期愉快！"
+      },
+      {
+       "id": "sentences-l108-3",
+       "english": "Safe travels!",
+       "chinese": "一路平安！"
+      },
+      {
+       "id": "sentences-l108-4",
+       "english": "Hope you feel better soon.",
+       "chinese": "希望你快点好起来。"
+      },
+      {
+       "id": "sentences-l108-5",
+       "english": "Good luck with your new job.",
+       "chinese": "祝你新工作顺利。"
+      },
+      {
+       "id": "sentences-l108-6",
+       "english": "Happy anniversary!",
+       "chinese": "周年快乐！"
       }
      ]
     }
