@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 17,
  "themes": [
   {
    "id": "subway",
@@ -57,11 +57,6 @@
        "id": "subway-bread-2",
        "english": "Hearty Multigrain",
        "chinese": "全谷物杂粮面包"
-      },
-      {
-       "id": "subway-bread-3",
-       "english": "Honey Oat",
-       "chinese": "蜂蜜燕麦面包"
       },
       {
        "id": "subway-bread-4",
@@ -504,11 +499,6 @@
        "chinese": "总共"
       },
       {
-       "id": "subway-l12-3",
-       "english": "Tax",
-       "chinese": "税"
-      },
-      {
        "id": "subway-l12-4",
        "english": "Tip",
        "chinese": "小费"
@@ -545,11 +535,6 @@
        "chinese": "大份双倍肉"
       },
       {
-       "id": "subway-l13-2",
-       "english": "9-Grain Wheat",
-       "chinese": "九谷小麦面包"
-      },
-      {
        "id": "subway-l13-3",
        "english": "Parmesan Oregano",
        "chinese": "帕玛森牛至面包"
@@ -563,11 +548,6 @@
        "id": "subway-l13-5",
        "english": "Jalapeño Cheddar Bread",
        "chinese": "辣椒芝士面包"
-      },
-      {
-       "id": "subway-l13-6",
-       "english": "Monterey Cheddar Bread",
-       "chinese": "蒙特雷芝士面包"
       }
      ]
     },
@@ -1417,11 +1397,6 @@
        "chinese": "普通汽油就行。"
       },
       {
-       "id": "sentences-l20-3",
-       "english": "Where can I park?",
-       "chinese": "我能在哪儿停车？"
-      },
-      {
        "id": "sentences-l20-4",
        "english": "I need to check the tires.",
        "chinese": "我需要检查轮胎。"
@@ -1523,11 +1498,6 @@
        "chinese": "我打电话是问我的订单。"
       },
       {
-       "id": "sentences-l23-2",
-       "english": "Can you speak slowly, please?",
-       "chinese": "你能说慢一点吗？"
-      },
-      {
        "id": "sentences-l23-3",
        "english": "The internet is not working.",
        "chinese": "网络用不了。"
@@ -1541,11 +1511,6 @@
        "id": "sentences-l23-5",
        "english": "Will someone come today?",
        "chinese": "今天会有人来吗？"
-      },
-      {
-       "id": "sentences-l23-6",
-       "english": "Thank you for your help.",
-       "chinese": "谢谢你的帮助。"
       }
      ]
     },
@@ -1615,11 +1580,6 @@
        "id": "sentences-l25-5",
        "english": "Can I have extra ketchup?",
        "chinese": "能多给点番茄酱吗？"
-      },
-      {
-       "id": "sentences-l25-6",
-       "english": "That's all, thank you.",
-       "chinese": "就这些，谢谢。"
       }
      ]
     },
@@ -1758,16 +1718,6 @@
        "id": "sentences-l29-4",
        "english": "Is it on sale?",
        "chinese": "它打折吗？"
-      },
-      {
-       "id": "sentences-l29-5",
-       "english": "I'll take it.",
-       "chinese": "我就买这个。"
-      },
-      {
-       "id": "sentences-l29-6",
-       "english": "Just looking, thanks.",
-       "chinese": "我就看看，谢谢。"
       }
      ]
     },
@@ -1999,11 +1949,6 @@
      "pattern": "Have a…! / Take…（祝你…… / 保重）",
      "words": [
       {
-       "id": "sentences-l36-1",
-       "english": "Have a nice day!",
-       "chinese": "祝你今天愉快！"
-      },
-      {
        "id": "sentences-l36-2",
        "english": "Take care.",
        "chinese": "保重。"
@@ -2130,11 +2075,6 @@
        "chinese": "我想减肥。"
       },
       {
-       "id": "sentences-l39-5",
-       "english": "What time do you close?",
-       "chinese": "你们几点关门？"
-      },
-      {
        "id": "sentences-l39-6",
        "english": "Is there a trainer here?",
        "chinese": "这里有教练吗？"
@@ -2155,11 +2095,6 @@
        "id": "sentences-l40-2",
        "english": "How long will delivery take?",
        "chinese": "外卖要多久？"
-      },
-      {
-       "id": "sentences-l40-3",
-       "english": "Can I pay by card?",
-       "chinese": "能刷卡吗？"
       },
       {
        "id": "sentences-l40-4",
@@ -2490,11 +2425,6 @@
        "chinese": "屏幕碎了。"
       },
       {
-       "id": "sentences-l49-3",
-       "english": "Can you fix it today?",
-       "chinese": "今天能修好吗？"
-      },
-      {
        "id": "sentences-l49-4",
        "english": "How much is a new battery?",
        "chinese": "换电池多少钱？"
@@ -2688,11 +2618,6 @@
        "id": "sentences-l54-5",
        "english": "I need my eyebrows done.",
        "chinese": "我要修眉毛。"
-      },
-      {
-       "id": "sentences-l54-6",
-       "english": "How much is it total?",
-       "chinese": "一共多少钱？"
       }
      ]
     },
@@ -2947,11 +2872,6 @@
        "id": "sentences-l61-5",
        "english": "What's the minimum balance?",
        "chinese": "最低余额是多少？"
-      },
-      {
-       "id": "sentences-l61-6",
-       "english": "Thank you for your help.",
-       "chinese": "谢谢你的帮助。"
       }
      ]
     },
@@ -3034,11 +2954,6 @@
      "title": "给孩子请假",
      "pattern": "My child… / He has…（我孩子…… / 他……）",
      "words": [
-      {
-       "id": "sentences-l64-1",
-       "english": "My child is sick today.",
-       "chinese": "我孩子今天病了。"
-      },
       {
        "id": "sentences-l64-2",
        "english": "He has a fever.",
@@ -3159,11 +3074,6 @@
        "id": "sentences-l67-3",
        "english": "Utilities are included.",
        "chinese": "水电费包含在内。"
-      },
-      {
-       "id": "sentences-l67-4",
-       "english": "When can I move in?",
-       "chinese": "什么时候能搬进来？"
       },
       {
        "id": "sentences-l67-5",
@@ -3299,11 +3209,6 @@
        "chinese": "我们订了两位。"
       },
       {
-       "id": "sentences-l71-2",
-       "english": "Can we sit by the window?",
-       "chinese": "能坐窗边吗？"
-      },
-      {
        "id": "sentences-l71-3",
        "english": "I'm allergic to nuts.",
        "chinese": "我对坚果过敏。"
@@ -3391,11 +3296,6 @@
        "id": "sentences-l73-5",
        "english": "Can I pay in parts?",
        "chinese": "能分期付吗？"
-      },
-      {
-       "id": "sentences-l73-6",
-       "english": "When should I come back?",
-       "chinese": "什么时候复查？"
       }
      ]
     },
@@ -3502,11 +3402,6 @@
        "id": "sentences-l76-5",
        "english": "Thank you for coming.",
        "chinese": "谢谢你来。"
-      },
-      {
-       "id": "sentences-l76-6",
-       "english": "I had a great time.",
-       "chinese": "我玩得很开心。"
       }
      ]
     },
@@ -3539,11 +3434,6 @@
        "id": "sentences-l77-5",
        "english": "The weather is perfect today.",
        "chinese": "今天天气真好。"
-      },
-      {
-       "id": "sentences-l77-6",
-       "english": "See you tomorrow.",
-       "chinese": "明天见。"
       }
      ]
     },
@@ -3576,11 +3466,6 @@
        "id": "sentences-l78-5",
        "english": "I'm looking for a new job.",
        "chinese": "我在找新工作。"
-      },
-      {
-       "id": "sentences-l78-6",
-       "english": "Good luck!",
-       "chinese": "祝你好运！"
       }
      ]
     },
@@ -3788,11 +3673,6 @@
        "id": "sentences-l84-3",
        "english": "Add me on WeChat.",
        "chinese": "加我微信。"
-      },
-      {
-       "id": "sentences-l84-4",
-       "english": "Drive safe.",
-       "chinese": "路上小心。"
       },
       {
        "id": "sentences-l84-5",
@@ -4446,11 +4326,6 @@
        "id": "sentences-l102-5",
        "english": "Let me know if you need anything.",
        "chinese": "需要什么就告诉我。"
-      },
-      {
-       "id": "sentences-l102-6",
-       "english": "I really appreciate your help.",
-       "chinese": "真的很感谢你的帮忙。"
       }
      ]
     },
@@ -4667,6 +4542,2174 @@
        "id": "sentences-l108-6",
        "english": "Happy anniversary!",
        "chinese": "周年快乐！"
+      }
+     ]
+    },
+    {
+     "id": "l109",
+     "title": "打疫苗",
+     "pattern": "I'd like to get… / Do I need…?（我想打…… / 我需要……吗）",
+     "words": [
+      {
+       "id": "sentences-l109-1",
+       "english": "I'd like to get a flu shot today.",
+       "chinese": "我想今天打流感疫苗。"
+      },
+      {
+       "id": "sentences-l109-2",
+       "english": "Do I need an appointment, or can I just walk in?",
+       "chinese": "需要预约吗，还是可以直接来打？"
+      },
+      {
+       "id": "sentences-l109-3",
+       "english": "Should I bring my insurance card?",
+       "chinese": "我需要带保险卡吗？"
+      },
+      {
+       "id": "sentences-l109-4",
+       "english": "Which arm do you prefer?",
+       "chinese": "您想打哪只胳膊？"
+      },
+      {
+       "id": "sentences-l109-5",
+       "english": "Will my arm be sore afterwards?",
+       "chinese": "打完之后胳膊会酸痛吗？"
+      },
+      {
+       "id": "sentences-l109-6",
+       "english": "Can I get the paperwork for my records?",
+       "chinese": "能给我一份接种记录留底吗？"
+      }
+     ]
+    },
+    {
+     "id": "l110",
+     "title": "在急诊室",
+     "pattern": "I need… / It hurts…（我需要…… / ……疼）",
+     "words": [
+      {
+       "id": "sentences-l110-1",
+       "english": "I need to see a doctor right away.",
+       "chinese": "我需要马上看医生。"
+      },
+      {
+       "id": "sentences-l110-2",
+       "english": "I fell and I think I sprained my ankle.",
+       "chinese": "我摔了一跤，脚踝好像扭伤了。"
+      },
+      {
+       "id": "sentences-l110-3",
+       "english": "It hurts a lot when I put weight on it.",
+       "chinese": "脚一用力就疼得厉害。"
+      },
+      {
+       "id": "sentences-l110-4",
+       "english": "I'm allergic to penicillin.",
+       "chinese": "我对青霉素过敏。"
+      },
+      {
+       "id": "sentences-l110-5",
+       "english": "How long is the wait tonight?",
+       "chinese": "今晚要等多久？"
+      },
+      {
+       "id": "sentences-l110-6",
+       "english": "Can someone call my husband for me?",
+       "chinese": "能帮我给我丈夫打个电话吗？"
+      }
+     ]
+    },
+    {
+     "id": "l111",
+     "title": "每年体检",
+     "pattern": "I'm here for… / When will…?（我来做…… / 什么时候……）",
+     "words": [
+      {
+       "id": "sentences-l111-1",
+       "english": "I'm here for my annual physical.",
+       "chinese": "我来做年度体检。"
+      },
+      {
+       "id": "sentences-l111-2",
+       "english": "I fasted for twelve hours, like the nurse said.",
+       "chinese": "我按护士说的空腹了十二个小时。"
+      },
+      {
+       "id": "sentences-l111-4",
+       "english": "When will the results be ready?",
+       "chinese": "结果什么时候能出来？"
+      },
+      {
+       "id": "sentences-l111-5",
+       "english": "Will someone call me if anything looks wrong?",
+       "chinese": "如果有什么异常，会有人打电话告诉我吗？"
+      },
+      {
+       "id": "sentences-l111-6",
+       "english": "Can I get a copy of my results?",
+       "chinese": "能给我一份检查结果的复印件吗？"
+      }
+     ]
+    },
+    {
+     "id": "l112",
+     "title": "信用卡被盗刷",
+     "pattern": "I didn't make… / Can you…?（这笔不是我刷的 / 能帮我……吗）",
+     "words": [
+      {
+       "id": "sentences-l112-1",
+       "english": "There's a charge on my card that I didn't make.",
+       "chinese": "我的卡上有一笔不是我刷的消费。"
+      },
+      {
+       "id": "sentences-l112-2",
+       "english": "I think my card was stolen or copied.",
+       "chinese": "我觉得我的卡被盗了或者被复制了。"
+      },
+      {
+       "id": "sentences-l112-4",
+       "english": "Will I get my money back?",
+       "chinese": "这笔钱能退回来吗？"
+      },
+      {
+       "id": "sentences-l112-5",
+       "english": "How long will the new card take to arrive?",
+       "chinese": "新卡要多久才能寄到？"
+      },
+      {
+       "id": "sentences-l112-6",
+       "english": "Please send the replacement to my home address.",
+       "chinese": "请把补办的卡寄到我家里。"
+      }
+     ]
+    },
+    {
+     "id": "l113",
+     "title": "保险理赔",
+     "pattern": "I'd like to file… / What do I need…?（我要申请…… / 我需要准备……）",
+     "words": [
+      {
+       "id": "sentences-l113-1",
+       "english": "I'd like to file a claim for a car accident.",
+       "chinese": "我要申请一次车祸的保险理赔。"
+      },
+      {
+       "id": "sentences-l113-2",
+       "english": "The other driver ran a red light and hit me.",
+       "chinese": "是对方闯红灯撞了我。"
+      },
+      {
+       "id": "sentences-l113-3",
+       "english": "Nobody was hurt, but my door is badly dented.",
+       "chinese": "没人受伤，但我的车门凹得很厉害。"
+      },
+      {
+       "id": "sentences-l113-4",
+       "english": "What documents do I need to send you?",
+       "chinese": "我需要给你们发哪些材料？"
+      },
+      {
+       "id": "sentences-l113-5",
+       "english": "Can I take the car to my own repair shop?",
+       "chinese": "我能去自己常去的修理厂修吗？"
+      },
+      {
+       "id": "sentences-l113-6",
+       "english": "How long does the whole process usually take?",
+       "chinese": "整个流程一般要多久？"
+      }
+     ]
+    },
+    {
+     "id": "l114",
+     "title": "报税咨询",
+     "pattern": "I need help with… / What should I bring…?（我需要帮我…… / 我要带什么……）",
+     "words": [
+      {
+       "id": "sentences-l114-1",
+       "english": "I need help filing my taxes this year.",
+       "chinese": "我今年需要有人帮我报税。"
+      },
+      {
+       "id": "sentences-l114-2",
+       "english": "This is my first time filing in the US.",
+       "chinese": "这是我第一次在美国报税。"
+      },
+      {
+       "id": "sentences-l114-3",
+       "english": "What documents should I bring to the appointment?",
+       "chinese": "预约那天我要带哪些文件？"
+      },
+      {
+       "id": "sentences-l114-4",
+       "english": "My husband and I want to file jointly.",
+       "chinese": "我和我丈夫想一起联合申报。"
+      },
+      {
+       "id": "sentences-l114-5",
+       "english": "How much do you charge for a simple return?",
+       "chinese": "简单的报税你们收多少钱？"
+      },
+      {
+       "id": "sentences-l114-6",
+       "english": "When is the deadline this year?",
+       "chinese": "今年的截止日期是哪天？"
+      }
+     ]
+    },
+    {
+     "id": "l115",
+     "title": "非紧急报警",
+     "pattern": "I'd like to report… / This isn't…（我要报告…… / 这不是……）",
+     "words": [
+      {
+       "id": "sentences-l115-1",
+       "english": "This isn't an emergency, but I'd like to report something.",
+       "chinese": "这不是紧急情况，但我想报告一件事。"
+      },
+      {
+       "id": "sentences-l115-2",
+       "english": "My neighbor's dog barks all night, every night.",
+       "chinese": "我邻居的狗每天晚上叫一整夜。"
+      },
+      {
+       "id": "sentences-l115-3",
+       "english": "Someone broke into my car last night.",
+       "chinese": "昨晚有人把我的车窗砸了闯进车里。"
+      },
+      {
+       "id": "sentences-l115-4",
+       "english": "Nothing was taken, but the window is broken.",
+       "chinese": "东西没丢，但车窗玻璃碎了。"
+      },
+      {
+       "id": "sentences-l115-5",
+       "english": "Can an officer come take a look?",
+       "chinese": "能派一位警官过来看一下吗？"
+      },
+      {
+       "id": "sentences-l115-6",
+       "english": "Should I file the report online instead?",
+       "chinese": "我是不是在网上提交报告就行？"
+      }
+     ]
+    },
+    {
+     "id": "l116",
+     "title": "被警察拦下",
+     "pattern": "Sorry, officer… / Can I…?（抱歉，警官…… / 我可以……吗）",
+     "words": [
+      {
+       "id": "sentences-l116-1",
+       "english": "Sorry, officer, was I speeding?",
+       "chinese": "抱歉，警官，我超速了吗？"
+      },
+      {
+       "id": "sentences-l116-2",
+       "english": "Here's my license and registration.",
+       "chinese": "这是我的驾照和车辆登记证。"
+      },
+      {
+       "id": "sentences-l116-3",
+       "english": "Can I ask why you pulled me over?",
+       "chinese": "我能问一下您为什么拦我吗？"
+      },
+      {
+       "id": "sentences-l116-4",
+       "english": "The car is mine, and the insurance is in the glove box.",
+       "chinese": "车是我的，保险单在手套箱里。"
+      },
+      {
+       "id": "sentences-l116-5",
+       "english": "Can I reach over and get it?",
+       "chinese": "我可以伸手去拿吗？"
+      },
+      {
+       "id": "sentences-l116-6",
+       "english": "Thank you, officer. I'll slow down.",
+       "chinese": "谢谢警官，我会开慢一点的。"
+      }
+     ]
+    },
+    {
+     "id": "l117",
+     "title": "道路救援",
+     "pattern": "My car… / I need…（我的车…… / 我需要……）",
+     "words": [
+      {
+       "id": "sentences-l117-1",
+       "english": "My car won't start, and I think the battery is dead.",
+       "chinese": "我的车打不着火，估计是电瓶没电了。"
+      },
+      {
+       "id": "sentences-l117-2",
+       "english": "I'm parked in the lot behind the grocery store.",
+       "chinese": "我停在超市后面的停车场里。"
+      },
+      {
+       "id": "sentences-l117-3",
+       "english": "I need a jump start, please.",
+       "chinese": "请帮我搭电启动一下。"
+      },
+      {
+       "id": "sentences-l117-4",
+       "english": "How long will it take for someone to get here?",
+       "chinese": "救援人员多久能到？"
+      },
+      {
+       "id": "sentences-l117-5",
+       "english": "If it can't be fixed here, can you tow it to a shop?",
+       "chinese": "如果现场修不好，能帮我拖到修理厂吗？"
+      },
+      {
+       "id": "sentences-l117-6",
+       "english": "Is this covered by my membership?",
+       "chinese": "这个服务在我的会员权益里吗？"
+      }
+     ]
+    },
+    {
+     "id": "l118",
+     "title": "车辆年检",
+     "pattern": "I'm here for… / What happens if…?（我来做…… / 如果不过会怎样）",
+     "words": [
+      {
+       "id": "sentences-l118-1",
+       "english": "I'm here for my state inspection.",
+       "chinese": "我来做州里的车辆年检。"
+      },
+      {
+       "id": "sentences-l118-3",
+       "english": "How long does the inspection take?",
+       "chinese": "年检大概要多久？"
+      },
+      {
+       "id": "sentences-l118-4",
+       "english": "What happens if my car doesn't pass?",
+       "chinese": "如果我的车没通过会怎么样？"
+      },
+      {
+       "id": "sentences-l118-5",
+       "english": "Can you fix the problem and re-inspect it today?",
+       "chinese": "你们能今天修好再重新检一次吗？"
+      },
+      {
+       "id": "sentences-l118-6",
+       "english": "Where do I put the new sticker?",
+       "chinese": "新的年检贴纸贴在哪里？"
+      }
+     ]
+    },
+    {
+     "id": "l119",
+     "title": "换机油保养",
+     "pattern": "I need… / How often should…?（我需要…… / 多久应该……一次）",
+     "words": [
+      {
+       "id": "sentences-l119-1",
+       "english": "I need an oil change, please.",
+       "chinese": "请帮我换一下机油。"
+      },
+      {
+       "id": "sentences-l119-2",
+       "english": "Do you use full synthetic oil?",
+       "chinese": "你们用的是全合成机油吗？"
+      },
+      {
+       "id": "sentences-l119-3",
+       "english": "Can you also check the tire pressure and brakes?",
+       "chinese": "能顺便帮我检查一下胎压和刹车吗？"
+      },
+      {
+       "id": "sentences-l119-4",
+       "english": "How often should I come in for this?",
+       "chinese": "这个保养我应该多久来做一次？"
+      },
+      {
+       "id": "sentences-l119-5",
+       "english": "There's a coupon on your website — can I use it?",
+       "chinese": "你们网站上有个优惠券，我能用吗？"
+      },
+      {
+       "id": "sentences-l119-6",
+       "english": "Please don't do any extra work without asking me first.",
+       "chinese": "请不要没问过我就做额外的项目。"
+      }
+     ]
+    },
+    {
+     "id": "l120",
+     "title": "停车缴费",
+     "pattern": "Where can I…? / I lost…（我在哪儿能…… / 我把……弄丢了）",
+     "words": [
+      {
+       "id": "sentences-l120-1",
+       "english": "Where do I pay for parking?",
+       "chinese": "停车费在哪里交？"
+      },
+      {
+       "id": "sentences-l120-2",
+       "english": "The payment machine isn't taking my card.",
+       "chinese": "缴费机不认我的卡。"
+      },
+      {
+       "id": "sentences-l120-3",
+       "english": "I lost my parking ticket. What should I do?",
+       "chinese": "我把停车票弄丢了，该怎么办？"
+      },
+      {
+       "id": "sentences-l120-4",
+       "english": "Is there a flat rate for the whole day?",
+       "chinese": "停一整天有固定价吗？"
+      },
+      {
+       "id": "sentences-l120-5",
+       "english": "Can I pay with my phone instead?",
+       "chinese": "我能用手机付吗？"
+      },
+      {
+       "id": "sentences-l120-6",
+       "english": "How much time do I have to leave after paying?",
+       "chinese": "交完费后我有多少时间开出去？"
+      }
+     ]
+    },
+    {
+     "id": "l121",
+     "title": "去洗车",
+     "pattern": "I'd like… / Does it include…?（我想选…… / 包含……吗）",
+     "words": [
+      {
+       "id": "sentences-l121-1",
+       "english": "I'd like the basic wash, please.",
+       "chinese": "我想选基础洗车。"
+      },
+      {
+       "id": "sentences-l121-2",
+       "english": "Does that include cleaning the inside too?",
+       "chinese": "这个包含车内清洁吗？"
+      },
+      {
+       "id": "sentences-l121-3",
+       "english": "Can you vacuum the back seat? My kids made a mess.",
+       "chinese": "能帮我吸一下后座吗？孩子们弄得一团糟。"
+      },
+      {
+       "id": "sentences-l121-4",
+       "english": "How much extra is the wax?",
+       "chinese": "打蜡要多加多少钱？"
+      },
+      {
+       "id": "sentences-l121-5",
+       "english": "Do I stay in the car during the wash?",
+       "chinese": "洗车的时候我留在车里吗？"
+      },
+      {
+       "id": "sentences-l121-6",
+       "english": "Where do I pick up my car afterwards?",
+       "chinese": "洗完我去哪儿取车？"
+      }
+     ]
+    },
+    {
+     "id": "l122",
+     "title": "车被拖走了",
+     "pattern": "I think my car was… / Where is…?（我觉得我的车被…… / ……在哪儿）",
+     "words": [
+      {
+       "id": "sentences-l122-1",
+       "english": "I think my car was towed.",
+       "chinese": "我觉得我的车被拖走了。"
+      },
+      {
+       "id": "sentences-l122-2",
+       "english": "It was parked right here an hour ago.",
+       "chinese": "一个小时前它就停在这儿。"
+      },
+      {
+       "id": "sentences-l122-3",
+       "english": "Who do I call to find out where it is?",
+       "chinese": "我该打给谁问车在哪儿？"
+      },
+      {
+       "id": "sentences-l122-4",
+       "english": "Which lot was it taken to?",
+       "chinese": "车被拖到哪个停车场了？"
+      },
+      {
+       "id": "sentences-l122-5",
+       "english": "How much will it cost to get it back?",
+       "chinese": "把车取回来要多少钱？"
+      },
+      {
+       "id": "sentences-l122-6",
+       "english": "What ID do I need to bring to pick it up?",
+       "chinese": "我去取车要带什么证件？"
+      }
+     ]
+    },
+    {
+     "id": "l123",
+     "title": "租车还车",
+     "pattern": "I'm here to return… / Is everything…?（我来还…… / 都没问题吗）",
+     "words": [
+      {
+       "id": "sentences-l123-1",
+       "english": "I'm here to return this rental car.",
+       "chinese": "我来还这辆租的车。"
+      },
+      {
+       "id": "sentences-l123-2",
+       "english": "I filled up the tank on my way here.",
+       "chinese": "我来之前把油加满了。"
+      },
+      {
+       "id": "sentences-l123-3",
+       "english": "There's a small scratch that was already there when I picked it up.",
+       "chinese": "有个小划痕，我提车的时候就已经有了。"
+      },
+      {
+       "id": "sentences-l123-4",
+       "english": "Can we walk around the car together?",
+       "chinese": "我们能一起绕车检查一圈吗？"
+      },
+      {
+       "id": "sentences-l123-5",
+       "english": "Is everything okay? No extra charges?",
+       "chinese": "都没问题吧？不会有额外收费吧？"
+      },
+      {
+       "id": "sentences-l123-6",
+       "english": "Please email me the final receipt.",
+       "chinese": "请把最终收据发到我的邮箱。"
+      }
+     ]
+    },
+    {
+     "id": "l124",
+     "title": "去机场接人",
+     "pattern": "I'm picking up… / Where can I…?（我来接…… / 我在哪儿能……）",
+     "words": [
+      {
+       "id": "sentences-l124-1",
+       "english": "I'm picking up my friend from the airport.",
+       "chinese": "我来机场接我朋友。"
+      },
+      {
+       "id": "sentences-l124-2",
+       "english": "Her flight lands at six, but it's delayed by an hour.",
+       "chinese": "她的航班六点落地，但延误了一个小时。"
+      },
+      {
+       "id": "sentences-l124-3",
+       "english": "Where is the cell phone waiting lot?",
+       "chinese": "接机等候区（手机等待区）在哪儿？"
+      },
+      {
+       "id": "sentences-l124-4",
+       "english": "Can I park there for free while I wait?",
+       "chinese": "等的时候可以在那儿免费停车吗？"
+      },
+      {
+       "id": "sentences-l124-5",
+       "english": "Which terminal is international arrivals?",
+       "chinese": "国际到达在哪个航站楼？"
+      },
+      {
+       "id": "sentences-l124-6",
+       "english": "I'll wait for her right outside baggage claim.",
+       "chinese": "我就在行李提取处外面等她。"
+      }
+     ]
+    },
+    {
+     "id": "l125",
+     "title": "干洗店送洗",
+     "pattern": "I need these… / Can you get… out?（这些我要…… / ……能洗掉吗）",
+     "words": [
+      {
+       "id": "sentences-l125-1",
+       "english": "I need these two dresses dry-cleaned.",
+       "chinese": "这两条裙子我要干洗。"
+      },
+      {
+       "id": "sentences-l125-2",
+       "english": "There's a coffee stain on the sleeve — can you get it out?",
+       "chinese": "袖子上有咖啡渍，能洗掉吗？"
+      },
+      {
+       "id": "sentences-l125-3",
+       "english": "Please be careful, this fabric is very delicate.",
+       "chinese": "请小心一点，这个面料很娇贵。"
+      },
+      {
+       "id": "sentences-l125-4",
+       "english": "I need them back by Friday morning. Is that possible?",
+       "chinese": "我周五早上要取，来得及吗？"
+      },
+      {
+       "id": "sentences-l125-5",
+       "english": "How much extra is the rush service?",
+       "chinese": "加急服务要多收多少钱？"
+      },
+      {
+       "id": "sentences-l125-6",
+       "english": "I lost my claim ticket. Can I still pick them up?",
+       "chinese": "我把取衣票弄丢了，还能取衣服吗？"
+      }
+     ]
+    },
+    {
+     "id": "l126",
+     "title": "打印复印店",
+     "pattern": "I need to print… / Can you make…?（我要打印…… / 能帮我做……吗）",
+     "words": [
+      {
+       "id": "sentences-l126-1",
+       "english": "I need to print a document from my phone.",
+       "chinese": "我要打印手机里的一个文件。"
+      },
+      {
+       "id": "sentences-l126-2",
+       "english": "Can I email it to you and have it printed here?",
+       "chinese": "我把文件发到你们邮箱，在这儿打出来可以吗？"
+      },
+      {
+       "id": "sentences-l126-3",
+       "english": "I need twenty copies, in color, double-sided.",
+       "chinese": "我要印二十份，彩色、双面。"
+      },
+      {
+       "id": "sentences-l126-4",
+       "english": "Can you bind these pages into a booklet?",
+       "chinese": "能把这些页装订成一本小册子吗？"
+      },
+      {
+       "id": "sentences-l126-5",
+       "english": "Do you have a fax machine I can use?",
+       "chinese": "你们有传真机可以用吗？"
+      },
+      {
+       "id": "sentences-l126-6",
+       "english": "How much will all of this cost?",
+       "chinese": "这些一共多少钱？"
+      }
+     ]
+    },
+    {
+     "id": "l127",
+     "title": "配钥匙",
+     "pattern": "I need a copy of… / Does it work for…?（我要配一把…… / 能配……的吗）",
+     "words": [
+      {
+       "id": "sentences-l127-1",
+       "english": "I need a copy of this house key.",
+       "chinese": "我要配一把这个房门钥匙。"
+      },
+      {
+       "id": "sentences-l127-2",
+       "english": "Can you also copy a car key with a chip?",
+       "chinese": "带芯片的车钥匙也能配吗？"
+      },
+      {
+       "id": "sentences-l127-3",
+       "english": "How long does it take to make one?",
+       "chinese": "配一把要多久？"
+      },
+      {
+       "id": "sentences-l127-4",
+       "english": "What if the copy doesn't work? Can I bring it back?",
+       "chinese": "如果配的钥匙不好用，能拿回来吗？"
+      },
+      {
+       "id": "sentences-l127-5",
+       "english": "I'd like two copies, just in case.",
+       "chinese": "给我配两把吧，以防万一。"
+      },
+      {
+       "id": "sentences-l127-6",
+       "english": "Can you cut it while I wait?",
+       "chinese": "我就在这儿等着，你能当场配吗？"
+      }
+     ]
+    },
+    {
+     "id": "l128",
+     "title": "租搬家卡车",
+     "pattern": "I'd like to rent… / What size do I need…?（我想租…… / 我需要多大的……）",
+     "words": [
+      {
+       "id": "sentences-l128-1",
+       "english": "I'd like to rent a moving truck for Saturday.",
+       "chinese": "我想租一辆周六用的搬家卡车。"
+      },
+      {
+       "id": "sentences-l128-2",
+       "english": "I'm moving out of a two-bedroom apartment. What size do I need?",
+       "chinese": "我要搬的是两居室公寓，需要多大的车？"
+      },
+      {
+       "id": "sentences-l128-3",
+       "english": "Does the truck come with blankets and a dolly?",
+       "chinese": "车里带搬家毯和推车吗？"
+      },
+      {
+       "id": "sentences-l128-4",
+       "english": "How much is the mileage charge?",
+       "chinese": "里程费怎么算？"
+      },
+      {
+       "id": "sentences-l128-5",
+       "english": "What time do I have to return it by?",
+       "chinese": "我最晚几点要还车？"
+      },
+      {
+       "id": "sentences-l128-6",
+       "english": "Can I add a second driver?",
+       "chinese": "我能再加一个司机吗？"
+      }
+     ]
+    },
+    {
+     "id": "l129",
+     "title": "买家具",
+     "pattern": "Do you have…? / How long…?（有……吗 / 要多久……）",
+     "words": [
+      {
+       "id": "sentences-l129-1",
+       "english": "Do you have this sofa in a darker color?",
+       "chinese": "这个沙发有深一点的颜色吗？"
+      },
+      {
+       "id": "sentences-l129-2",
+       "english": "Is the floor model on sale?",
+       "chinese": "这个样品在打折吗？"
+      },
+      {
+       "id": "sentences-l129-3",
+       "english": "Can I schedule the delivery for a Saturday morning?",
+       "chinese": "能约在周六上午送货吗？"
+      },
+      {
+       "id": "sentences-l129-4",
+       "english": "Is delivery free, or is there a fee?",
+       "chinese": "送货免费吗，还是要收费？"
+      },
+      {
+       "id": "sentences-l129-5",
+       "english": "Can the delivery people take away my old couch?",
+       "chinese": "送货的人能把我的旧沙发拉走吗？"
+      },
+      {
+       "id": "sentences-l129-6",
+       "english": "What if it doesn't fit through my door?",
+       "chinese": "如果进不了我家门怎么办？"
+      }
+     ]
+    },
+    {
+     "id": "l130",
+     "title": "家电售后维修",
+     "pattern": "It's still under… / When can…?（还在保修期内 / 什么时候能……）",
+     "words": [
+      {
+       "id": "sentences-l130-1",
+       "english": "My washing machine stopped working last night.",
+       "chinese": "我的洗衣机昨晚坏了。"
+      },
+      {
+       "id": "sentences-l130-2",
+       "english": "It's still under warranty — I bought it eight months ago.",
+       "chinese": "它还在保修期内，我八个月前买的。"
+      },
+      {
+       "id": "sentences-l130-3",
+       "english": "It makes a loud noise and won't drain.",
+       "chinese": "它声音特别大，还排不出水。"
+      },
+      {
+       "id": "sentences-l130-4",
+       "english": "When can a technician come to my house?",
+       "chinese": "维修师傅什么时候能上门？"
+      },
+      {
+       "id": "sentences-l130-5",
+       "english": "Do I need to pay anything for the visit?",
+       "chinese": "上门这一趟我要付钱吗？"
+      },
+      {
+       "id": "sentences-l130-6",
+       "english": "Please call me half an hour before you arrive.",
+       "chinese": "请在到之前半小时给我打个电话。"
+      }
+     ]
+    },
+    {
+     "id": "l131",
+     "title": "退房验房",
+     "pattern": "I'm moving out… / When will I get…?（我要退房了 / 什么时候能拿到……）",
+     "words": [
+      {
+       "id": "sentences-l131-1",
+       "english": "I'm moving out at the end of this month.",
+       "chinese": "我这个月底退房搬走。"
+      },
+      {
+       "id": "sentences-l131-2",
+       "english": "When can we do the final walk-through together?",
+       "chinese": "我们什么时候能一起做最后的验房？"
+      },
+      {
+       "id": "sentences-l131-3",
+       "english": "I cleaned everything and fixed the small holes in the walls.",
+       "chinese": "我都打扫干净了，墙上的小钉眼也补好了。"
+      },
+      {
+       "id": "sentences-l131-4",
+       "english": "Those scratches on the floor were there when I moved in.",
+       "chinese": "地板上那些划痕是我搬进来的时候就有的。"
+      },
+      {
+       "id": "sentences-l131-5",
+       "english": "When will I get my deposit back?",
+       "chinese": "我的押金什么时候能退？"
+      },
+      {
+       "id": "sentences-l131-6",
+       "english": "Please send the final statement to my new address.",
+       "chinese": "请把最后的结算单寄到我的新地址。"
+      }
+     ]
+    },
+    {
+     "id": "l132",
+     "title": "和房东谈续租",
+     "pattern": "I'd like to renew… / Can we keep…?（我想续租…… / 能保持……吗）",
+     "words": [
+      {
+       "id": "sentences-l132-1",
+       "english": "I'd like to renew my lease for another year.",
+       "chinese": "我想再续租一年。"
+      },
+      {
+       "id": "sentences-l132-2",
+       "english": "Can we keep the rent the same this time?",
+       "chinese": "这次房租能保持不变吗？"
+      },
+      {
+       "id": "sentences-l132-3",
+       "english": "A smaller increase would really help me.",
+       "chinese": "涨得少一点对我帮助很大。"
+      },
+      {
+       "id": "sentences-l132-4",
+       "english": "Could I switch to a month-to-month lease instead?",
+       "chinese": "我能改成按月租的合同吗？"
+      },
+      {
+       "id": "sentences-l132-5",
+       "english": "When do I need to sign by?",
+       "chinese": "我最晚什么时候要签字？"
+      },
+      {
+       "id": "sentences-l132-6",
+       "english": "Thank you for being a great landlord.",
+       "chinese": "谢谢您，您是个很好的房东。"
+      }
+     ]
+    },
+    {
+     "id": "l133",
+     "title": "网络故障报修",
+     "pattern": "My internet… / I've already tried…（我的网络…… / 我已经试过……了）",
+     "words": [
+      {
+       "id": "sentences-l133-1",
+       "english": "My internet has been down since this morning.",
+       "chinese": "我的网络从今天早上就断了。"
+      },
+      {
+       "id": "sentences-l133-2",
+       "english": "I've already tried restarting the router twice.",
+       "chinese": "我已经重启过两次路由器了。"
+      },
+      {
+       "id": "sentences-l133-3",
+       "english": "The light on the modem is blinking red.",
+       "chinese": "调制解调器上的灯在闪红光。"
+      },
+      {
+       "id": "sentences-l133-4",
+       "english": "Is there an outage in my area?",
+       "chinese": "我这一带是不是在故障维修？"
+      },
+      {
+       "id": "sentences-l133-5",
+       "english": "I work from home, so I really need it back today.",
+       "chinese": "我在家上班，今天真的需要它恢复。"
+      },
+      {
+       "id": "sentences-l133-6",
+       "english": "Will I get a credit for the days without service?",
+       "chinese": "没网的这几天会给我减免费用吗？"
+      }
+     ]
+    },
+    {
+     "id": "l134",
+     "title": "更改邮寄地址",
+     "pattern": "I'd like to change… / Starting from…（我要更改…… / 从……开始）",
+     "words": [
+      {
+       "id": "sentences-l134-1",
+       "english": "I'd like to change my mailing address.",
+       "chinese": "我要更改我的邮寄地址。"
+      },
+      {
+       "id": "sentences-l134-2",
+       "english": "I'm moving next week, and the change starts on Monday.",
+       "chinese": "我下周搬家，地址从周一开始变更。"
+      },
+      {
+       "id": "sentences-l134-3",
+       "english": "Can you forward my mail to the new address?",
+       "chinese": "能把我的信件转寄到新地址吗？"
+      },
+      {
+       "id": "sentences-l134-4",
+       "english": "How long does the forwarding last?",
+       "chinese": "转寄服务能持续多久？"
+      },
+      {
+       "id": "sentences-l134-5",
+       "english": "I also need to update the address on my bank account.",
+       "chinese": "我还要去更新银行账户上的地址。"
+      },
+      {
+       "id": "sentences-l134-6",
+       "english": "Will I get a confirmation letter?",
+       "chinese": "我会收到一封确认信吗？"
+      }
+     ]
+    },
+    {
+     "id": "l135",
+     "title": "大件垃圾处理",
+     "pattern": "How do I get rid of…? / Can I put… out?（……怎么处理 / 我能把……放出去吗）",
+     "words": [
+      {
+       "id": "sentences-l135-1",
+       "english": "How do I get rid of an old mattress?",
+       "chinese": "旧床垫要怎么处理？"
+      },
+      {
+       "id": "sentences-l135-2",
+       "english": "Can I put it out on the curb on trash day?",
+       "chinese": "垃圾日那天我能把它放路边吗？"
+      },
+      {
+       "id": "sentences-l135-3",
+       "english": "Do I need to schedule a bulk pickup first?",
+       "chinese": "我需要先预约大件垃圾回收吗？"
+      },
+      {
+       "id": "sentences-l135-4",
+       "english": "Is there a fee for picking it up?",
+       "chinese": "上门收大件要收费吗？"
+      },
+      {
+       "id": "sentences-l135-5",
+       "english": "The city website says I need to wrap it in a plastic bag.",
+       "chinese": "市政府网站说要先用塑料袋把它包起来。"
+      },
+      {
+       "id": "sentences-l135-6",
+       "english": "Can I drop it off at the dump myself?",
+       "chinese": "我能自己把它拉到垃圾场扔掉吗？"
+      }
+     ]
+    },
+    {
+     "id": "l136",
+     "title": "冬天保暖防冻",
+     "pattern": "I'm worried about… / What should I do…?（我担心…… / ……我该怎么办）",
+     "words": [
+      {
+       "id": "sentences-l136-1",
+       "english": "It's going to be way below freezing tonight.",
+       "chinese": "今晚气温会降到冰点以下很多。"
+      },
+      {
+       "id": "sentences-l136-2",
+       "english": "I'm worried the pipes will freeze.",
+       "chinese": "我担心水管会冻住。"
+      },
+      {
+       "id": "sentences-l136-3",
+       "english": "Should I let the faucets drip a little?",
+       "chinese": "我应该让水龙头稍微滴一点水吗？"
+      },
+      {
+       "id": "sentences-l136-4",
+       "english": "Our heater is making a strange smell.",
+       "chinese": "我们的暖气有一股奇怪的味道。"
+      },
+      {
+       "id": "sentences-l136-5",
+       "english": "What should I do if a pipe bursts?",
+       "chinese": "如果水管冻裂了我该怎么办？"
+      },
+      {
+       "id": "sentences-l136-6",
+       "english": "Can I turn off the water at the main valve?",
+       "chinese": "我能把总水阀关掉吗？"
+      }
+     ]
+    },
+    {
+     "id": "l137",
+     "title": "失物招领",
+     "pattern": "I think I left… / Has anyone turned in…?（我好像把……落下了 / 有人交来……吗）",
+     "words": [
+      {
+       "id": "sentences-l137-1",
+       "english": "I think I left my umbrella on the bus this morning.",
+       "chinese": "我好像把伞落在今天早上的公交车上了。"
+      },
+      {
+       "id": "sentences-l137-2",
+       "english": "Has anyone turned in a black wallet?",
+       "chinese": "有人交来一个黑色钱包吗？"
+      },
+      {
+       "id": "sentences-l137-3",
+       "english": "It's a blue jacket with my keys in the pocket.",
+       "chinese": "是一件蓝色外套，口袋里有我的钥匙。"
+      },
+      {
+       "id": "sentences-l137-4",
+       "english": "Where is the lost and found office?",
+       "chinese": "失物招领处在哪儿？"
+      },
+      {
+       "id": "sentences-l137-5",
+       "english": "Can I leave my phone number in case it shows up?",
+       "chinese": "我能留个电话吗，找到了通知我？"
+      },
+      {
+       "id": "sentences-l137-6",
+       "english": "How long do you keep lost items?",
+       "chinese": "捡到的东西你们保留多久？"
+      }
+     ]
+    },
+    {
+     "id": "l138",
+     "title": "外卖送错了",
+     "pattern": "This isn't… / I ordered…（这不是…… / 我点的是……）",
+     "words": [
+      {
+       "id": "sentences-l138-1",
+       "english": "This isn't my order — I think the bags got mixed up.",
+       "chinese": "这不是我的单，我觉得餐袋拿混了。"
+      },
+      {
+       "id": "sentences-l138-2",
+       "english": "I ordered chicken, but this is a burger and fries.",
+       "chinese": "我点的是鸡肉，这个却是汉堡和薯条。"
+      },
+      {
+       "id": "sentences-l138-3",
+       "english": "The drinks are missing too.",
+       "chinese": "饮料也少了。"
+      },
+      {
+       "id": "sentences-l138-4",
+       "english": "Can you send the driver back with the right order?",
+       "chinese": "能让骑手把正确的餐送回来吗？"
+      },
+      {
+       "id": "sentences-l138-5",
+       "english": "How long will that take? The food will be cold.",
+       "chinese": "那要多久？菜都该凉了。"
+      },
+      {
+       "id": "sentences-l138-6",
+       "english": "If it's too late, I'd rather have a refund.",
+       "chinese": "如果太晚了，我宁愿退款。"
+      }
+     ]
+    },
+    {
+     "id": "l139",
+     "title": "快递丢件",
+     "pattern": "It says… but… / I never got…（显示……可是…… / 我根本没收到）",
+     "words": [
+      {
+       "id": "sentences-l139-1",
+       "english": "The tracking says my package was delivered, but it's not here.",
+       "chinese": "物流显示包裹已送达，但我根本没看到。"
+      },
+      {
+       "id": "sentences-l139-2",
+       "english": "I've checked the porch, the mailbox, and the side door.",
+       "chinese": "门廊、邮箱和侧门我都找过了。"
+      },
+      {
+       "id": "sentences-l139-3",
+       "english": "Maybe it was delivered to the wrong house.",
+       "chinese": "可能送错到别人家了。"
+      },
+      {
+       "id": "sentences-l139-4",
+       "english": "Can you check the GPS location of the delivery?",
+       "chinese": "能帮我查一下投递时的定位吗？"
+      },
+      {
+       "id": "sentences-l139-5",
+       "english": "If it's lost, how do I get a refund or a replacement?",
+       "chinese": "如果丢了，我怎么退款或者补发？"
+      },
+      {
+       "id": "sentences-l139-6",
+       "english": "Next time, can I have packages held at the store for pickup?",
+       "chinese": "下次能不能把包裹留在店里我自取？"
+      }
+     ]
+    },
+    {
+     "id": "l140",
+     "title": "酒店退房",
+     "pattern": "I'd like to check out… / What's this charge…?（我要退房…… / 这笔费用是……）",
+     "words": [
+      {
+       "id": "sentences-l140-1",
+       "english": "I'd like to check out, please. Room 512.",
+       "chinese": "我要退房，512 房。"
+      },
+      {
+       "id": "sentences-l140-2",
+       "english": "Can I get a late checkout at noon instead of eleven?",
+       "chinese": "我能晚到中午退房吗，不用十一点？"
+      },
+      {
+       "id": "sentences-l140-3",
+       "english": "What's this charge on my bill? I didn't use the minibar.",
+       "chinese": "账单上这笔费用是什么？我没用过迷你吧。"
+      },
+      {
+       "id": "sentences-l140-4",
+       "english": "The room was clean and quiet — we had a great stay.",
+       "chinese": "房间干净又安静，我们住得很好。"
+      },
+      {
+       "id": "sentences-l140-5",
+       "english": "Can I leave my bags here until my flight tonight?",
+       "chinese": "我今晚的航班之前，能把行李先寄存在这儿吗？"
+      },
+      {
+       "id": "sentences-l140-6",
+       "english": "Please email me the receipt for work.",
+       "chinese": "请把收据发我邮箱，我要拿去报销。"
+      }
+     ]
+    },
+    {
+     "id": "l141",
+     "title": "住民宿",
+     "pattern": "We're staying at… / What's the code…?（我们住在…… / ……密码是多少）",
+     "words": [
+      {
+       "id": "sentences-l141-1",
+       "english": "We just arrived, but the door code isn't working.",
+       "chinese": "我们刚到，但是门锁密码打不开。"
+      },
+      {
+       "id": "sentences-l141-2",
+       "english": "Could you text me the Wi-Fi password?",
+       "chinese": "能把 Wi-Fi 密码发短信给我吗？"
+      },
+      {
+       "id": "sentences-l141-3",
+       "english": "Where should we park our car?",
+       "chinese": "我们的车应该停在哪儿？"
+      },
+      {
+       "id": "sentences-l141-4",
+       "english": "The listing says check-in is at three — can we come an hour early?",
+       "chinese": "页面上写三点入住，我们能提前一小时到吗？"
+      },
+      {
+       "id": "sentences-l141-5",
+       "english": "There are no towels in the bathroom. Where can I find more?",
+       "chinese": "浴室里没有毛巾，哪里还有多的？"
+      },
+      {
+       "id": "sentences-l141-6",
+       "english": "What should we do with the trash when we check out?",
+       "chinese": "退房的时候垃圾要怎么处理？"
+      }
+     ]
+    },
+    {
+     "id": "l142",
+     "title": "餐厅等位",
+     "pattern": "How long is the wait…? / Can you text me…?（要等多久…… / 能发短信……吗）",
+     "words": [
+      {
+       "id": "sentences-l142-1",
+       "english": "How long is the wait for a table for two?",
+       "chinese": "两位的话要等多久？"
+      },
+      {
+       "id": "sentences-l142-2",
+       "english": "Can I put my name on the waiting list?",
+       "chinese": "我能把名字加到等位名单上吗？"
+      },
+      {
+       "id": "sentences-l142-3",
+       "english": "Can you text me when our table is ready?",
+       "chinese": "我们的桌子好了能发短信通知我吗？"
+      },
+      {
+       "id": "sentences-l142-4",
+       "english": "We'll be waiting right outside.",
+       "chinese": "我们就在门外等。"
+      },
+      {
+       "id": "sentences-l142-5",
+       "english": "Is it okay if we sit at the bar instead?",
+       "chinese": "我们坐吧台那边可以吗？"
+      },
+      {
+       "id": "sentences-l142-6",
+       "english": "Do you close the kitchen at ten?",
+       "chinese": "你们厨房十点就停了吗？"
+      }
+     ]
+    },
+    {
+     "id": "l143",
+     "title": "请客买单",
+     "pattern": "It's my treat… / Please let me…（我请客…… / 让我来……）",
+     "words": [
+      {
+       "id": "sentences-l143-1",
+       "english": "It's my treat tonight — please put everything on my card.",
+       "chinese": "今晚我请客，都刷我的卡吧。"
+      },
+      {
+       "id": "sentences-l143-2",
+       "english": "No, really, let me get this one. You got it last time.",
+       "chinese": "别客气，这次真让我来，上次是你请的。"
+      },
+      {
+       "id": "sentences-l143-3",
+       "english": "Order whatever you like — don't worry about the price.",
+       "chinese": "想吃什么随便点，不用看价格。"
+      },
+      {
+       "id": "sentences-l143-4",
+       "english": "Can I pay at the table, or do I go to the front?",
+       "chinese": "我能在桌上结账，还是要去前台？"
+      },
+      {
+       "id": "sentences-l143-5",
+       "english": "Please add a twenty percent tip to the total.",
+       "chinese": "请在总价上加百分之二十的小费。"
+      },
+      {
+       "id": "sentences-l143-6",
+       "english": "Thank you all for coming — I had a great time.",
+       "chinese": "谢谢大家来，我今晚特别开心。"
+      }
+     ]
+    },
+    {
+     "id": "l144",
+     "title": "AA制分账",
+     "pattern": "Let's split… / I'll send you…（我们平摊吧 / 我转给你……）",
+     "words": [
+      {
+       "id": "sentences-l144-1",
+       "english": "Let's just split the bill evenly.",
+       "chinese": "我们就把账单平摊吧。"
+      },
+      {
+       "id": "sentences-l144-2",
+       "english": "I only had a salad, so I'll pay for mine separately.",
+       "chinese": "我只点了个沙拉，我的那份单独付吧。"
+      },
+      {
+       "id": "sentences-l144-3",
+       "english": "Can you put it on your card? I'll send you my share.",
+       "chinese": "你先刷卡吧，我把我那份转给你。"
+      },
+      {
+       "id": "sentences-l144-4",
+       "english": "Do you have Venmo? I'll send it right now.",
+       "chinese": "你有 Venmo 吗？我现在就转。"
+      },
+      {
+       "id": "sentences-l144-5",
+       "english": "Don't forget to add tax and tip before we split it.",
+       "chinese": "平摊之前别忘了把税和小费算进去。"
+      },
+      {
+       "id": "sentences-l144-6",
+       "english": "That comes to about twenty-three dollars each.",
+       "chinese": "算下来每人大概二十三块钱。"
+      }
+     ]
+    },
+    {
+     "id": "l145",
+     "title": "给小费",
+     "pattern": "How much should I…? / Is the tip…?（我该给多少…… / 小费……了吗）",
+     "words": [
+      {
+       "id": "sentences-l145-1",
+       "english": "How much should I tip the driver?",
+       "chinese": "我该给司机多少小费？"
+      },
+      {
+       "id": "sentences-l145-2",
+       "english": "Is the tip already included in the bill?",
+       "chinese": "小费已经算进账单里了吗？"
+      },
+      {
+       "id": "sentences-l145-3",
+       "english": "For good service, people usually leave around twenty percent.",
+       "chinese": "服务好的话，大家一般给百分之二十左右。"
+      },
+      {
+       "id": "sentences-l145-4",
+       "english": "Can I add the tip on the card, or should it be cash?",
+       "chinese": "小费能刷卡加吗，还是要给现金？"
+      },
+      {
+       "id": "sentences-l145-5",
+       "english": "The hairdresser did a great job, so I'll leave a little extra.",
+       "chinese": "理发师手艺很好，我多给一点。"
+      },
+      {
+       "id": "sentences-l145-6",
+       "english": "There's a tip jar by the register.",
+       "chinese": "收银台旁边有个小费罐。"
+      }
+     ]
+    },
+    {
+     "id": "l146",
+     "title": "节日采购",
+     "pattern": "I'm looking for… / Do you gift-wrap…?（我在找…… / 你们包礼物……吗）",
+     "words": [
+      {
+       "id": "sentences-l146-1",
+       "english": "I'm shopping for Christmas gifts for my family.",
+       "chinese": "我在给家人买圣诞礼物。"
+      },
+      {
+       "id": "sentences-l146-2",
+       "english": "Do you gift-wrap here? It's for my mom.",
+       "chinese": "你们这儿能包装礼物吗？这是送我妈的。"
+      },
+      {
+       "id": "sentences-l146-3",
+       "english": "Is this sweater on sale for the holiday?",
+       "chinese": "这件毛衣节日打折吗？"
+      },
+      {
+       "id": "sentences-l146-4",
+       "english": "Can I return it after Christmas if it doesn't fit?",
+       "chinese": "如果不合身，圣诞节之后还能退吗？"
+      },
+      {
+       "id": "sentences-l146-5",
+       "english": "Do you have a gift receipt I can put in the box?",
+       "chinese": "能给我一张礼品小票放盒子里吗？"
+      },
+      {
+       "id": "sentences-l146-6",
+       "english": "The mall is so crowded today — everyone is doing last-minute shopping.",
+       "chinese": "今天商场人真多，大家都在最后冲刺买礼物。"
+      }
+     ]
+    },
+    {
+     "id": "l147",
+     "title": "参加婚礼",
+     "pattern": "Thank you for inviting… / Where should I…?（谢谢邀请…… / 我该……在哪儿）",
+     "words": [
+      {
+       "id": "sentences-l147-1",
+       "english": "Thank you for inviting us — the ceremony was beautiful.",
+       "chinese": "谢谢你们邀请我们，婚礼仪式太美了。"
+      },
+      {
+       "id": "sentences-l147-2",
+       "english": "Where should I put the gift and the card?",
+       "chinese": "礼物和贺卡应该放在哪儿？"
+      },
+      {
+       "id": "sentences-l147-3",
+       "english": "Is there a seating chart, or can we sit anywhere?",
+       "chinese": "有座位表吗，还是随便坐？"
+      },
+      {
+       "id": "sentences-l147-4",
+       "english": "You two look so happy together.",
+       "chinese": "你们俩看起来好幸福。"
+      },
+      {
+       "id": "sentences-l147-5",
+       "english": "What time does the reception start?",
+       "chinese": "婚宴几点开始？"
+      },
+      {
+       "id": "sentences-l147-6",
+       "english": "We have to leave a little early — the babysitter needs to go home.",
+       "chinese": "我们得提前走一会儿，保姆要回家了。"
+      }
+     ]
+    },
+    {
+     "id": "l148",
+     "title": "订生日蛋糕",
+     "pattern": "I'd like to order… / Can you write…?（我想订…… / 能写上……吗）",
+     "words": [
+      {
+       "id": "sentences-l148-1",
+       "english": "I'd like to order a birthday cake for Saturday.",
+       "chinese": "我想订一个周六用的生日蛋糕。"
+      },
+      {
+       "id": "sentences-l148-2",
+       "english": "It needs to feed about fifteen people.",
+       "chinese": "大概要够十五个人吃。"
+      },
+      {
+       "id": "sentences-l148-3",
+       "english": "My daughter wants a chocolate cake with strawberries on top.",
+       "chinese": "我女儿想要巧克力蛋糕，上面放草莓。"
+      },
+      {
+       "id": "sentences-l148-4",
+       "english": "Can you write \"Happy Birthday\" and her name on it?",
+       "chinese": "能在上面写\"生日快乐\"和她的名字吗？"
+      },
+      {
+       "id": "sentences-l148-5",
+       "english": "She's turning eight, so please add a number eight candle.",
+       "chinese": "她八岁了，请再加一根数字 8 的蜡烛。"
+      },
+      {
+       "id": "sentences-l148-6",
+       "english": "What time can I pick it up on Saturday?",
+       "chinese": "周六我几点能来取？"
+      }
+     ]
+    },
+    {
+     "id": "l149",
+     "title": "农贸市场",
+     "pattern": "How much is…? / Can I try…?（……多少钱 / 我能尝尝……吗）",
+     "words": [
+      {
+       "id": "sentences-l149-1",
+       "english": "Are these tomatoes grown locally?",
+       "chinese": "这些西红柿是本地种的吗？"
+      },
+      {
+       "id": "sentences-l149-2",
+       "english": "Can I try a strawberry before I buy a whole basket?",
+       "chinese": "我能先尝一颗草莓再决定买一整篮吗？"
+      },
+      {
+       "id": "sentences-l149-3",
+       "english": "How much is a dozen eggs?",
+       "chinese": "一打鸡蛋多少钱？"
+      },
+      {
+       "id": "sentences-l149-4",
+       "english": "Do you take cards, or is it cash only?",
+       "chinese": "你们收卡吗，还是只收现金？"
+      },
+      {
+       "id": "sentences-l149-5",
+       "english": "These peaches smell amazing. I'll take two pounds.",
+       "chinese": "这些桃子闻起来真香，我要两磅。"
+      },
+      {
+       "id": "sentences-l149-6",
+       "english": "What time do you close up today?",
+       "chinese": "你们今天几点收摊？"
+      }
+     ]
+    },
+    {
+     "id": "l150",
+     "title": "车库甩卖",
+     "pattern": "Would you take…? / Is this still…?（……卖吗 / 这个还在……吗）",
+     "words": [
+      {
+       "id": "sentences-l150-1",
+       "english": "How much are you asking for this bike?",
+       "chinese": "这辆自行车你卖多少钱？"
+      },
+      {
+       "id": "sentences-l150-2",
+       "english": "Would you take twenty for it? It has a flat tire.",
+       "chinese": "二十块卖吗？它的轮胎没气了。"
+      },
+      {
+       "id": "sentences-l150-3",
+       "english": "Does this lamp still work?",
+       "chinese": "这盏灯还能用吗？"
+      },
+      {
+       "id": "sentences-l150-4",
+       "english": "If I buy both chairs, can you give me a better price?",
+       "chinese": "两把椅子我都买，能便宜点吗？"
+      },
+      {
+       "id": "sentences-l150-5",
+       "english": "I'll come back this afternoon — will you still be here?",
+       "chinese": "我下午再来，你们还在吗？"
+      },
+      {
+       "id": "sentences-l150-6",
+       "english": "Can you hold this table for me for ten minutes?",
+       "chinese": "能帮我把这张桌子留十分钟吗？"
+      }
+     ]
+    },
+    {
+     "id": "l151",
+     "title": "露营准备",
+     "pattern": "I need… for camping / Do we need…?（露营我需要…… / 我们需要……吗）",
+     "words": [
+      {
+       "id": "sentences-l151-1",
+       "english": "I need a tent that sleeps four people.",
+       "chinese": "我需要一顶能睡四个人的帐篷。"
+      },
+      {
+       "id": "sentences-l151-2",
+       "english": "Do we need to book the campsite in advance?",
+       "chinese": "营地需要提前预订吗？"
+      },
+      {
+       "id": "sentences-l151-3",
+       "english": "How much firewood should we buy?",
+       "chinese": "我们该买多少柴火？"
+      },
+      {
+       "id": "sentences-l151-4",
+       "english": "Are campfires allowed this weekend?",
+       "chinese": "这周末允许生篝火吗？"
+      },
+      {
+       "id": "sentences-l151-5",
+       "english": "We should bring bug spray and a flashlight.",
+       "chinese": "我们应该带上驱虫喷雾和手电筒。"
+      },
+      {
+       "id": "sentences-l151-6",
+       "english": "What do we do with food so bears don't come?",
+       "chinese": "食物要怎么放才不会引来熊？"
+      }
+     ]
+    },
+    {
+     "id": "l152",
+     "title": "去国家公园",
+     "pattern": "What's the best…? / How long is…?（最值得……的是哪个 / ……有多长）",
+     "words": [
+      {
+       "id": "sentences-l152-1",
+       "english": "What's the best trail for a family with kids?",
+       "chinese": "带孩子走哪条步道最合适？"
+      },
+      {
+       "id": "sentences-l152-2",
+       "english": "How long is the loop, and is it very steep?",
+       "chinese": "这一圈有多长，陡不陡？"
+      },
+      {
+       "id": "sentences-l152-3",
+       "english": "Can we refill our water bottles somewhere on the trail?",
+       "chinese": "路上哪里能接水？"
+      },
+      {
+       "id": "sentences-l152-4",
+       "english": "What time is the ranger talk at the visitor center?",
+       "chinese": "游客中心的护林员讲解几点开始？"
+      },
+      {
+       "id": "sentences-l152-5",
+       "english": "Are dogs allowed on this trail?",
+       "chinese": "这条步道能带狗吗？"
+      },
+      {
+       "id": "sentences-l152-6",
+       "english": "We need a pass for the car, right?",
+       "chinese": "我们的车需要一张通行证对吧？"
+      }
+     ]
+    },
+    {
+     "id": "l153",
+     "title": "去游乐园",
+     "pattern": "How tall do you have to be…? / Where can we…?（要多高才能…… / 我们在哪儿能……）",
+     "words": [
+      {
+       "id": "sentences-l153-1",
+       "english": "How tall do you have to be for this ride?",
+       "chinese": "这个项目要多高才能玩？"
+      },
+      {
+       "id": "sentences-l153-2",
+       "english": "My son is two inches too short — is there anything he can ride nearby?",
+       "chinese": "我儿子差两英寸，有没有他能玩的在附近？"
+      },
+      {
+       "id": "sentences-l153-3",
+       "english": "Where can we buy tickets without waiting in the long line?",
+       "chinese": "哪儿能买票不用排这个长队？"
+      },
+      {
+       "id": "sentences-l153-4",
+       "english": "Is there a place to rent a stroller?",
+       "chinese": "有租婴儿车的地方吗？"
+      },
+      {
+       "id": "sentences-l153-5",
+       "english": "What time is the parade, and where does it start?",
+       "chinese": "花车巡游几点开始，从哪儿出发？"
+      },
+      {
+       "id": "sentences-l153-6",
+       "english": "Can we leave and come back in later today?",
+       "chinese": "我们能先出去，晚点再进来吗？"
+      }
+     ]
+    },
+    {
+     "id": "l154",
+     "title": "给孩子报名上学",
+     "pattern": "I'd like to enroll… / What documents…?（我想给……报名 / 需要哪些材料）",
+     "words": [
+      {
+       "id": "sentences-l154-1",
+       "english": "I'd like to enroll my daughter in kindergarten.",
+       "chinese": "我想给我女儿报幼儿园（学前班）。"
+      },
+      {
+       "id": "sentences-l154-2",
+       "english": "We just moved here from China last year.",
+       "chinese": "我们去年刚从中国搬来。"
+      },
+      {
+       "id": "sentences-l154-3",
+       "english": "What documents do I need to bring?",
+       "chinese": "我需要带哪些材料？"
+      },
+      {
+       "id": "sentences-l154-4",
+       "english": "Here are her vaccination records, translated into English.",
+       "chinese": "这是她的疫苗接种记录，已经翻译成英文了。"
+      },
+      {
+       "id": "sentences-l154-5",
+       "english": "Does the school bus come to our street?",
+       "chinese": "校车会开到我们这条街吗？"
+      },
+      {
+       "id": "sentences-l154-6",
+       "english": "Who do I call if she won't be at school one day?",
+       "chinese": "她哪天不能上学的话，我该打给谁？"
+      }
+     ]
+    },
+    {
+     "id": "l155",
+     "title": "孩子课外班",
+     "pattern": "I'd like to sign… up for… / How long is…?（我想给……报…… / ……多长时间）",
+     "words": [
+      {
+       "id": "sentences-l155-1",
+       "english": "I'd like to sign my son up for swimming lessons.",
+       "chinese": "我想给我儿子报游泳课。"
+      },
+      {
+       "id": "sentences-l155-2",
+       "english": "He's six and has never taken lessons before.",
+       "chinese": "他六岁了，以前没上过游泳课。"
+      },
+      {
+       "id": "sentences-l155-3",
+       "english": "How long is each class, and how many kids are in a group?",
+       "chinese": "每节课多长，一个班几个孩子？"
+      },
+      {
+       "id": "sentences-l155-4",
+       "english": "Do we need to buy any equipment?",
+       "chinese": "我们需要买什么装备吗？"
+      },
+      {
+       "id": "sentences-l155-5",
+       "english": "Can he try one class first before we pay for the season?",
+       "chinese": "交一整季的钱之前，能先试上一节吗？"
+      },
+      {
+       "id": "sentences-l155-6",
+       "english": "What happens if we miss a class?",
+       "chinese": "如果缺课了怎么办？"
+      }
+     ]
+    },
+    {
+     "id": "l156",
+     "title": "报夏令营",
+     "pattern": "I'm looking for… / What should he bring…?（我在找…… / 他要带什么……）",
+     "words": [
+      {
+       "id": "sentences-l156-1",
+       "english": "I'm looking for a summer camp for my eight-year-old.",
+       "chinese": "我在给我八岁的孩子找夏令营。"
+      },
+      {
+       "id": "sentences-l156-2",
+       "english": "Is it a day camp or does he sleep there?",
+       "chinese": "是白天去的那种，还是要在那儿住宿？"
+      },
+      {
+       "id": "sentences-l156-3",
+       "english": "What are the hours, and do you offer early drop-off?",
+       "chinese": "每天几点到几点，能提前送吗？"
+      },
+      {
+       "id": "sentences-l156-4",
+       "english": "What should he bring every day?",
+       "chinese": "他每天要带些什么？"
+      },
+      {
+       "id": "sentences-l156-5",
+       "english": "He's allergic to peanuts — who should I tell about that?",
+       "chinese": "他对花生过敏，这件事我该跟谁说？"
+      },
+      {
+       "id": "sentences-l156-6",
+       "english": "Is there a discount if we sign up for the whole summer?",
+       "chinese": "报整个暑假有优惠吗？"
+      }
+     ]
+    },
+    {
+     "id": "l157",
+     "title": "宠物寄养",
+     "pattern": "We're going on… / Can you send me…?（我们要去…… / 能发我……吗）",
+     "words": [
+      {
+       "id": "sentences-l157-1",
+       "english": "We're going on vacation for a week and need someone to watch our cat.",
+       "chinese": "我们要出去度假一周，需要有人帮我们看猫。"
+      },
+      {
+       "id": "sentences-l157-2",
+       "english": "Can you come to our house twice a day to feed her?",
+       "chinese": "你能每天来我家两次喂她吗？"
+      },
+      {
+       "id": "sentences-l157-3",
+       "english": "She's shy with strangers, so please go slowly with her.",
+       "chinese": "她怕生人，请慢慢跟她熟悉。"
+      },
+      {
+       "id": "sentences-l157-4",
+       "english": "Her food and litter are in the kitchen cabinet.",
+       "chinese": "她的猫粮和猫砂在厨房柜子里。"
+      },
+      {
+       "id": "sentences-l157-5",
+       "english": "If she seems sick, our vet's number is on the fridge.",
+       "chinese": "如果她不舒服，我们兽医的电话贴在冰箱上。"
+      },
+      {
+       "id": "sentences-l157-6",
+       "english": "Can you send me a photo of her every day?",
+       "chinese": "能每天给我发一张她的照片吗？"
+      }
+     ]
+    },
+    {
+     "id": "l158",
+     "title": "五金店买工具",
+     "pattern": "I need… to… / Which one should I…?（我需要……来…… / 我该买哪个）",
+     "words": [
+      {
+       "id": "sentences-l158-1",
+       "english": "I need a drill to hang some shelves.",
+       "chinese": "我需要一把电钻来装几个置物架。"
+      },
+      {
+       "id": "sentences-l158-2",
+       "english": "Which one should I get for light jobs around the house?",
+       "chinese": "家里干点小活的话，我该买哪个？"
+      },
+      {
+       "id": "sentences-l158-3",
+       "english": "Do I need to buy the drill bits separately?",
+       "chinese": "钻头要另外单独买吗？"
+      },
+      {
+       "id": "sentences-l158-4",
+       "english": "This paint is for a bathroom — it needs to handle moisture.",
+       "chinese": "这个油漆是刷浴室的，得防潮才行。"
+      },
+      {
+       "id": "sentences-l158-5",
+       "english": "Can I return it if I buy the wrong size?",
+       "chinese": "如果买错了尺寸，能退吗？"
+      },
+      {
+       "id": "sentences-l158-6",
+       "english": "Where can I find wood screws and wall anchors?",
+       "chinese": "木螺丝和墙锚在哪儿能找到？"
+      }
+     ]
+    },
+    {
+     "id": "l159",
+     "title": "捐赠旧物",
+     "pattern": "I'd like to donate… / Can I get a receipt…?（我想捐…… / 能给我收据……吗）",
+     "words": [
+      {
+       "id": "sentences-l159-1",
+       "english": "I'd like to donate these bags of clothes and some toys.",
+       "chinese": "我想捐这几袋衣服和一些玩具。"
+      },
+      {
+       "id": "sentences-l159-2",
+       "english": "Do you accept furniture, or only small items?",
+       "chinese": "你们收家具吗，还是只收小件？"
+      },
+      {
+       "id": "sentences-l159-3",
+       "english": "Can someone help me unload the car?",
+       "chinese": "能有人帮我从车上卸东西吗？"
+      },
+      {
+       "id": "sentences-l159-4",
+       "english": "Can I get a receipt for my taxes?",
+       "chinese": "能给我一张报税用的收据吗？"
+      },
+      {
+       "id": "sentences-l159-5",
+       "english": "What happens to things you can't sell?",
+       "chinese": "卖不掉的东西你们怎么处理？"
+      },
+      {
+       "id": "sentences-l159-6",
+       "english": "Do you pick up donations from homes?",
+       "chinese": "你们上门收捐赠的东西吗？"
+      }
+     ]
+    },
+    {
+     "id": "l160",
+     "title": "做社区志愿者",
+     "pattern": "I'd like to volunteer… / What do I need…?（我想做志愿者…… / 我需要……吗）",
+     "words": [
+      {
+       "id": "sentences-l160-1",
+       "english": "I'd like to volunteer at the food bank on weekends.",
+       "chinese": "我想周末去食物银行做志愿者。"
+      },
+      {
+       "id": "sentences-l160-2",
+       "english": "My English isn't perfect, but I'm happy to help with physical work.",
+       "chinese": "我英文不太好，但体力活我很乐意干。"
+      },
+      {
+       "id": "sentences-l160-3",
+       "english": "Do I need to sign up online first?",
+       "chinese": "我要先在网上报名吗？"
+      },
+      {
+       "id": "sentences-l160-4",
+       "english": "What time should I arrive, and where do I check in?",
+       "chinese": "我几点到，在哪儿签到？"
+      },
+      {
+       "id": "sentences-l160-5",
+       "english": "Can my teenage daughter volunteer with me?",
+       "chinese": "我十几岁的女儿能跟我一起来吗？"
+      },
+      {
+       "id": "sentences-l160-6",
+       "english": "Is there a minimum number of hours per month?",
+       "chinese": "每个月有最低服务时长要求吗？"
+      }
+     ]
+    },
+    {
+     "id": "l161",
+     "title": "和邻居有矛盾",
+     "pattern": "I wanted to talk about… / Could you…?（我想跟您聊聊…… / 您能不能……）",
+     "words": [
+      {
+       "id": "sentences-l161-1",
+       "english": "Hi, I wanted to talk about the noise last weekend.",
+       "chinese": "您好，我想跟您聊聊上周末噪音的事。"
+      },
+      {
+       "id": "sentences-l161-2",
+       "english": "The music was still going after midnight, and the kids couldn't sleep.",
+       "chinese": "音乐过了半夜还在放，孩子们睡不着。"
+      },
+      {
+       "id": "sentences-l161-3",
+       "english": "Could you turn it down a little after ten?",
+       "chinese": "十点之后能把音量调小一点吗？"
+      },
+      {
+       "id": "sentences-l161-4",
+       "english": "Also, your tree branches are hanging over our fence.",
+       "chinese": "还有，您家的树枝伸过我们篱笆了。"
+      },
+      {
+       "id": "sentences-l161-5",
+       "english": "I'd be happy to split the cost of trimming them.",
+       "chinese": "修剪的费用我愿意分摊一半。"
+      },
+      {
+       "id": "sentences-l161-6",
+       "english": "Thanks for understanding — I really appreciate it.",
+       "chinese": "谢谢您理解，我特别感激。"
+      }
+     ]
+    },
+    {
+     "id": "l162",
+     "title": "请人打扫房子",
+     "pattern": "I need someone to… / How much do you charge…?（我需要有人…… / 你们怎么收费）",
+     "words": [
+      {
+       "id": "sentences-l162-1",
+       "english": "I need someone to deep-clean my house before guests arrive.",
+       "chinese": "客人来之前，我需要有人把家里彻底打扫一遍。"
+      },
+      {
+       "id": "sentences-l162-2",
+       "english": "It's a three-bedroom house with two bathrooms.",
+       "chinese": "是三间卧室、两个卫生间的房子。"
+      },
+      {
+       "id": "sentences-l162-3",
+       "english": "How much do you charge for the first deep clean?",
+       "chinese": "第一次深度清洁收多少钱？"
+      },
+      {
+       "id": "sentences-l162-4",
+       "english": "Do you bring your own supplies and vacuum?",
+       "chinese": "你们自带清洁用品和吸尘器吗？"
+      },
+      {
+       "id": "sentences-l162-5",
+       "english": "Please pay special attention to the kitchen and the oven.",
+       "chinese": "请特别注意厨房和烤箱。"
+      },
+      {
+       "id": "sentences-l162-6",
+       "english": "If it goes well, can we set up a cleaning every two weeks?",
+       "chinese": "如果做得好，能定成每两周来一次吗？"
+      }
+     ]
+    },
+    {
+     "id": "l163",
+     "title": "手机套餐变更",
+     "pattern": "I'd like to add… / Why is my bill…?（我想加…… / 我的账单为什么……）",
+     "words": [
+      {
+       "id": "sentences-l163-1",
+       "english": "I'd like to add a line for my daughter.",
+       "chinese": "我想给我女儿加一条手机线路。"
+      },
+      {
+       "id": "sentences-l163-2",
+       "english": "Why is my bill twenty dollars higher this month?",
+       "chinese": "我这个月的账单为什么多了二十块钱？"
+      },
+      {
+       "id": "sentences-l163-3",
+       "english": "Can I switch to a cheaper plan without a penalty?",
+       "chinese": "我能换个便宜点的套餐吗，会不会有违约金？"
+      },
+      {
+       "id": "sentences-l163-4",
+       "english": "We don't use much data — most of the time we're on Wi-Fi.",
+       "chinese": "我们用不了多少流量，大部分时间都连 Wi-Fi。"
+      },
+      {
+       "id": "sentences-l163-5",
+       "english": "Is there a discount for autopay?",
+       "chinese": "自动付款有折扣吗？"
+      },
+      {
+       "id": "sentences-l163-6",
+       "english": "Please make the change start with the next billing cycle.",
+       "chinese": "请从下个账单周期开始变更。"
+      }
+     ]
+    },
+    {
+     "id": "l164",
+     "title": "领养宠物",
+     "pattern": "We're thinking about adopting… / What does the fee cover…?（我们想领养…… / 费用包含什么）",
+     "words": [
+      {
+       "id": "sentences-l164-1",
+       "english": "We're thinking about adopting a dog.",
+       "chinese": "我们想领养一只狗。"
+      },
+      {
+       "id": "sentences-l164-2",
+       "english": "We'd like a calm dog that's good with kids.",
+       "chinese": "我们想要一只性格温顺、跟孩子合得来的狗。"
+      },
+      {
+       "id": "sentences-l164-3",
+       "english": "Can we spend some time with him before we decide?",
+       "chinese": "决定之前，我们能先跟他相处一会儿吗？"
+      },
+      {
+       "id": "sentences-l164-4",
+       "english": "Is he already neutered and vaccinated?",
+       "chinese": "他做过绝育、打过疫苗了吗？"
+      },
+      {
+       "id": "sentences-l164-5",
+       "english": "What does the adoption fee cover?",
+       "chinese": "领养费都包含什么？"
+      },
+      {
+       "id": "sentences-l164-6",
+       "english": "If it doesn't work out, can we bring him back?",
+       "chinese": "如果实在合不来，我们能把他送回来吗？"
+      }
+     ]
+    },
+    {
+     "id": "l165",
+     "title": "健身房办停卡",
+     "pattern": "I'd like to freeze… / I never agreed to…（我想暂停…… / 我从没同意过……）",
+     "words": [
+      {
+       "id": "sentences-l165-1",
+       "english": "I'd like to freeze my membership for two months.",
+       "chinese": "我想把健身房会员暂停两个月。"
+      },
+      {
+       "id": "sentences-l165-2",
+       "english": "I'm traveling and won't be able to come in.",
+       "chinese": "我要出远门，期间来不了。"
+      },
+      {
+       "id": "sentences-l165-3",
+       "english": "Is there a fee to freeze it?",
+       "chinese": "暂停会员要收费吗？"
+      },
+      {
+       "id": "sentences-l165-4",
+       "english": "I want to cancel, but the app says I have to come in person.",
+       "chinese": "我想取消，但 App 上说必须本人到店办。"
+      },
+      {
+       "id": "sentences-l165-5",
+       "english": "I never agreed to this extra charge on my card.",
+       "chinese": "我从没同意过我卡上这笔额外的扣费。"
+      },
+      {
+       "id": "sentences-l165-6",
+       "english": "Can I get written confirmation of the cancellation?",
+       "chinese": "能给我一份取消的书面确认吗？"
+      }
+     ]
+    },
+    {
+     "id": "l166",
+     "title": "给家里汇款",
+     "pattern": "I'd like to send money to… / How long will it take…?（我想汇钱到…… / 要多久到账）",
+     "words": [
+      {
+       "id": "sentences-l166-1",
+       "english": "I'd like to send money to my family in China.",
+       "chinese": "我想给在中国的家人汇点钱。"
+      },
+      {
+       "id": "sentences-l166-2",
+       "english": "How much is the fee for sending five hundred dollars?",
+       "chinese": "汇五百美元手续费多少？"
+      },
+      {
+       "id": "sentences-l166-3",
+       "english": "How long will it take for them to receive it?",
+       "chinese": "他们多久能收到？"
+      },
+      {
+       "id": "sentences-l166-4",
+       "english": "What information do I need from them?",
+       "chinese": "我需要他们提供哪些信息？"
+      },
+      {
+       "id": "sentences-l166-5",
+       "english": "Will they pick it up in cash or get it in their bank account?",
+       "chinese": "他们是取现金，还是打到银行账户里？"
+      },
+      {
+       "id": "sentences-l166-6",
+       "english": "Can I do it from the app next time?",
+       "chinese": "下次我能在 App 上办吗？"
+      }
+     ]
+    },
+    {
+     "id": "l167",
+     "title": "请水管工",
+     "pattern": "We have a leak… / Is it an emergency…?（我们家漏水…… / 这算紧急情况吗）",
+     "words": [
+      {
+       "id": "sentences-l167-1",
+       "english": "We have a leak under the kitchen sink.",
+       "chinese": "我们厨房水槽下面漏水。"
+      },
+      {
+       "id": "sentences-l167-2",
+       "english": "The cabinet floor is all wet, and it's getting worse.",
+       "chinese": "柜子底部全是水，还越来越严重。"
+      },
+      {
+       "id": "sentences-l167-3",
+       "english": "Is it an emergency, or can it wait until tomorrow?",
+       "chinese": "这算紧急情况吗，还是能等到明天？"
+      },
+      {
+       "id": "sentences-l167-4",
+       "english": "How much do you charge just to come and look at it?",
+       "chinese": "光上门看一下要收多少钱？"
+      },
+      {
+       "id": "sentences-l167-5",
+       "english": "If it's a big repair, please give me a written estimate first.",
+       "chinese": "如果要大修，请先给我一份书面报价。"
+      },
+      {
+       "id": "sentences-l167-6",
+       "english": "Do you guarantee your work?",
+       "chinese": "你们的维修有保修吗？"
       }
      ]
     }
@@ -5305,11 +7348,6 @@
        "chinese": "银行"
       },
       {
-       "id": "out-l2-2",
-       "english": "Hospital",
-       "chinese": "医院"
-      },
-      {
        "id": "out-l2-3",
        "english": "School",
        "chinese": "学校"
@@ -5917,11 +7955,6 @@
        "chinese": "难过"
       },
       {
-       "id": "basics-l3-3",
-       "english": "Tired",
-       "chinese": "累"
-      },
-      {
        "id": "basics-l3-4",
        "english": "Hungry",
        "chinese": "饿"
@@ -5930,11 +7963,6 @@
        "id": "basics-l3-5",
        "english": "Thirsty",
        "chinese": "渴"
-      },
-      {
-       "id": "basics-l3-6",
-       "english": "Busy",
-       "chinese": "忙"
       },
       {
        "id": "basics-l3-7",
@@ -5953,26 +7981,6 @@
      "title": "健康小词",
      "words": [
       {
-       "id": "basics-l4-1",
-       "english": "Fever",
-       "chinese": "发烧"
-      },
-      {
-       "id": "basics-l4-2",
-       "english": "Cough",
-       "chinese": "咳嗽"
-      },
-      {
-       "id": "basics-l4-3",
-       "english": "Pain",
-       "chinese": "疼"
-      },
-      {
-       "id": "basics-l4-4",
-       "english": "Pill",
-       "chinese": "药片"
-      },
-      {
        "id": "basics-l4-5",
        "english": "Bandage",
        "chinese": "创可贴"
@@ -5981,11 +7989,6 @@
        "id": "basics-l4-6",
        "english": "Temperature",
        "chinese": "体温"
-      },
-      {
-       "id": "basics-l4-7",
-       "english": "Allergy",
-       "chinese": "过敏"
       },
       {
        "id": "basics-l4-8",
@@ -6065,11 +8068,6 @@
        "chinese": "饺子"
       },
       {
-       "id": "basics-l6-5",
-       "english": "Steak",
-       "chinese": "牛排"
-      },
-      {
        "id": "basics-l6-6",
        "english": "Seafood",
        "chinese": "海鲜"
@@ -6094,11 +8092,6 @@
        "id": "basics-l7-1",
        "english": "Phone",
        "chinese": "手机"
-      },
-      {
-       "id": "basics-l7-2",
-       "english": "Computer",
-       "chinese": "电脑"
       },
       {
        "id": "basics-l7-3",
@@ -6213,11 +8206,6 @@
        "chinese": "假期"
       },
       {
-       "id": "basics-l9-7",
-       "english": "Vacation",
-       "chinese": "度假"
-      },
-      {
        "id": "basics-l9-8",
        "english": "Trip",
        "chinese": "旅行"
@@ -6290,19 +8278,9 @@
        "chinese": "街道"
       },
       {
-       "id": "basics-l11-4",
-       "english": "Bridge",
-       "chinese": "桥"
-      },
-      {
        "id": "basics-l11-5",
        "english": "Corner",
        "chinese": "拐角"
-      },
-      {
-       "id": "basics-l11-6",
-       "english": "Traffic Light",
-       "chinese": "红绿灯"
       },
       {
        "id": "basics-l11-7",
@@ -6344,11 +8322,6 @@
        "id": "basics-l12-5",
        "english": "Bad",
        "chinese": "坏的"
-      },
-      {
-       "id": "basics-l12-6",
-       "english": "Easy",
-       "chinese": "容易的"
       },
       {
        "id": "basics-l12-7",
@@ -8390,26 +10363,6 @@
      "title": "说时间",
      "words": [
       {
-       "id": "work-l8-1",
-       "english": "Today",
-       "chinese": "今天"
-      },
-      {
-       "id": "work-l8-2",
-       "english": "Tomorrow",
-       "chinese": "明天"
-      },
-      {
-       "id": "work-l8-3",
-       "english": "Yesterday",
-       "chinese": "昨天"
-      },
-      {
-       "id": "work-l8-4",
-       "english": "Weekend",
-       "chinese": "周末"
-      },
-      {
        "id": "work-l8-5",
        "english": "Weekday",
        "chinese": "工作日"
@@ -8980,11 +10933,6 @@
        "chinese": "易碎"
       },
       {
-       "id": "post-l6-5",
-       "english": "Handle with Care",
-       "chinese": "小心轻放"
-      },
-      {
        "id": "post-l6-6",
        "english": "Add Insurance",
        "chinese": "给包裹保价"
@@ -9064,11 +11012,6 @@
        "id": "barber-l2-1",
        "english": "Haircut",
        "chinese": "理发、发型"
-      },
-      {
-       "id": "barber-l2-2",
-       "english": "Trim",
-       "chinese": "修剪一下"
       },
       {
        "id": "barber-l2-3",
@@ -10565,11 +12508,6 @@
        "id": "phone-l3-7",
        "english": "Wrong Department",
        "chinese": "部门不对"
-      },
-      {
-       "id": "phone-l3-8",
-       "english": "Connect Me",
-       "chinese": "帮我接通（某人）"
       }
      ]
     },
@@ -10678,11 +12616,6 @@
        "id": "phone-l6-2",
        "english": "Speaking",
        "chinese": "我就是（本人接电话）"
-      },
-      {
-       "id": "phone-l6-3",
-       "english": "One Moment, Please",
-       "chinese": "请稍等一下"
       },
       {
        "id": "phone-l6-4",
@@ -11815,11 +13748,6 @@
        "chinese": "我的订单"
       },
       {
-       "id": "amazon-l6-2",
-       "english": "Order History",
-       "chinese": "历史订单"
-      },
-      {
        "id": "amazon-l6-3",
        "english": "Write a Review",
        "chinese": "写一条评价"
@@ -12072,16 +14000,6 @@
        "id": "walmart-l5-5",
        "english": "Price Match",
        "chinese": "买贵了退差价"
-      },
-      {
-       "id": "walmart-l5-6",
-       "english": "Rain Check",
-       "chinese": "特价缺货时开的预订券"
-      },
-      {
-       "id": "walmart-l5-7",
-       "english": "Layaway",
-       "chinese": "付定金留货慢慢付"
       },
       {
        "id": "walmart-l5-8",
@@ -12530,11 +14448,6 @@
        "id": "cvs-l3-1",
        "english": "Refill a Prescription",
        "chinese": "续配处方药"
-      },
-      {
-       "id": "cvs-l3-2",
-       "english": "Request a Refill",
-       "chinese": "申请续配"
       },
       {
        "id": "cvs-l3-3",
@@ -15051,11 +16964,6 @@
        "chinese": "今日特餐"
       },
       {
-       "id": "restaurant-l2-2",
-       "english": "Chef's Special",
-       "chinese": "主厨推荐菜"
-      },
-      {
        "id": "restaurant-l2-3",
        "english": "Seasonal Menu",
        "chinese": "时令菜单"
@@ -15194,11 +17102,6 @@
        "chinese": "各付各的账单"
       },
       {
-       "id": "restaurant-l5-3",
-       "english": "Pay Separately",
-       "chinese": "分开付"
-      },
-      {
        "id": "restaurant-l5-4",
        "english": "Tip on the Card",
        "chinese": "小费刷在卡上"
@@ -15217,11 +17120,6 @@
        "id": "restaurant-l5-7",
        "english": "Sign the Receipt",
        "chinese": "在小票上签字"
-      },
-      {
-       "id": "restaurant-l5-8",
-       "english": "Doggy Bag",
-       "chinese": "打包袋（剩菜带走）"
       }
      ]
     },
@@ -15359,11 +17257,6 @@
        "id": "gasstation-l2-6",
        "english": "Lift the Lever",
        "chinese": "抬起油泵开关"
-      },
-      {
-       "id": "gasstation-l2-7",
-       "english": "Choose the Grade",
-       "chinese": "选油的等级"
       },
       {
        "id": "gasstation-l2-8",
@@ -15695,11 +17588,6 @@
        "id": "airport-l3-7",
        "english": "Now Boarding Group 3",
        "chinese": "现在第3组登机"
-      },
-      {
-       "id": "airport-l3-8",
-       "english": "Zone Boarding",
-       "chinese": "按区域分组登机"
       }
      ]
     },
@@ -16740,11 +18628,6 @@
        "chinese": "眼科医生"
       },
       {
-       "id": "optical-l1-7",
-       "english": "Optometrist",
-       "chinese": "验光师"
-      },
-      {
        "id": "optical-l1-8",
        "english": "Same-Day Appointments",
        "chinese": "当天能约上"
@@ -17310,11 +19193,6 @@
        "chinese": "开始新订单"
       },
       {
-       "id": "instacart-l1-7",
-       "english": "Choose a Store",
-       "chinese": "选一家店"
-      },
-      {
        "id": "instacart-l1-8",
        "english": "Use My Saved Address",
        "chinese": "用我保存的地址"
@@ -17616,11 +19494,6 @@
        "chinese": "收藏这个房子"
       },
       {
-       "id": "zillow-l2-2",
-       "english": "Heart the Listing",
-       "chinese": "点爱心收藏"
-      },
-      {
        "id": "zillow-l2-3",
        "english": "Price Cut",
        "chinese": "降价了"
@@ -17672,11 +19545,6 @@
        "chinese": "提问咨询"
       },
       {
-       "id": "zillow-l3-4",
-       "english": "Request a Tour",
-       "chinese": "申请看房"
-      },
-      {
        "id": "zillow-l3-5",
        "english": "Virtual Tour",
        "chinese": "线上看房（视频）"
@@ -17706,11 +19574,6 @@
        "id": "zillow-l4-1",
        "english": "Zestimate",
        "chinese": "Zillow 的估价"
-      },
-      {
-       "id": "zillow-l4-2",
-       "english": "Estimated Value",
-       "chinese": "估算价值"
       },
       {
        "id": "zillow-l4-3",
@@ -17972,11 +19835,6 @@
        "chinese": "高峰时段图"
       },
       {
-       "id": "yelp-l3-7",
-       "english": "Wait Time Estimate",
-       "chinese": "等位时间估算"
-      },
-      {
        "id": "yelp-l3-8",
        "english": "Busy Right Now",
        "chinese": "现在很忙（人多）"
@@ -18085,11 +19943,6 @@
        "chinese": "找我附近的水管工"
       },
       {
-       "id": "yelp-l6-2",
-       "english": "Get Quotes from Pros",
-       "chinese": "让商家报价"
-      },
-      {
        "id": "yelp-l6-3",
        "english": "Project Cost Guide",
        "chinese": "项目价格参考"
@@ -18168,11 +20021,6 @@
        "id": "whatsapp-l1-7",
        "english": "Profile Photo",
        "chinese": "头像"
-      },
-      {
-       "id": "whatsapp-l1-8",
-       "english": "Write a Status",
-       "chinese": "写个状态签名"
       }
      ]
     },
@@ -18448,11 +20296,6 @@
        "id": "bankapp-l1-6",
        "english": "Session Timed Out",
        "chinese": "登录超时了"
-      },
-      {
-       "id": "bankapp-l1-7",
-       "english": "Biometric Login",
-       "chinese": "生物识别登录"
       },
       {
        "id": "bankapp-l1-8",
@@ -19069,11 +20912,6 @@
        "id": "transit-l2-7",
        "english": "Coins and Bills",
        "chinese": "硬币和纸币"
-      },
-      {
-       "id": "transit-l2-8",
-       "english": "Reload at the Station",
-       "chinese": "在车站充值"
       }
      ]
     },
@@ -19085,11 +20923,6 @@
        "id": "transit-l3-1",
        "english": "Board at the Front",
        "chinese": "从前门上车"
-      },
-      {
-       "id": "transit-l3-2",
-       "english": "Tap Your Card",
-       "chinese": "刷你的卡"
       },
       {
        "id": "transit-l3-3",
@@ -20108,11 +21941,6 @@
        "id": "buyingcar-l6-7",
        "english": "Smog Check Every Two Years",
        "chinese": "每两年尾气检测"
-      },
-      {
-       "id": "buyingcar-l6-8",
-       "english": "Trade It In Later",
-       "chinese": "以后再置换"
       }
      ]
     }
@@ -20469,11 +22297,6 @@
        "id": "jobhunt-l2-2",
        "english": "Work History",
        "chinese": "工作经历"
-      },
-      {
-       "id": "jobhunt-l2-3",
-       "english": "References Available",
-       "chinese": "可提供推荐人"
       },
       {
        "id": "jobhunt-l2-4",
@@ -20917,11 +22740,6 @@
        "id": "taxes-l5-7",
        "english": "Refund in Three Weeks",
        "chinese": "三周内退税"
-      },
-      {
-       "id": "taxes-l5-8",
-       "english": "Check the Status Online",
-       "chinese": "网上查状态"
       }
      ]
     },
@@ -20953,11 +22771,6 @@
        "id": "taxes-l6-5",
        "english": "Amended Return",
        "chinese": "更正税表"
-      },
-      {
-       "id": "taxes-l6-6",
-       "english": "Fix a Mistake",
-       "chinese": "改一个错误"
       },
       {
        "id": "taxes-l6-7",
@@ -22530,11 +24343,6 @@
        "id": "translate-l3-6",
        "english": "Ask Him to Speak into the Phone",
        "chinese": "请他对着手机说"
-      },
-      {
-       "id": "translate-l3-7",
-       "english": "Face-to-Face Translation",
-       "chinese": "面对面翻译"
       },
       {
        "id": "translate-l3-8",
